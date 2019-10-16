@@ -1,0 +1,16 @@
+Related: [[Home]]
+
+| fqrn | Release| Date Released | Highlights |
+| ------------- | ------------- | ------------- | ------------- |
+| [[D26.RIO.10.3.2.5]] | *10.3.2 Rio Patch 5* | *2019.09.25* | Win32 debugging fix |
+| [[D26.RIO.10.3.2.4]] | *10.3.2 Rio Patch 4* | *2019.08.13* | Building changed files fix |
+| [[D26.RIO.10.3.2.3]] | *10.3.2 Rio Patch 3* | *2019.08.13* | Toolchain/debugger fixes |
+| [[D26.RIO.10.3.2.2]] | *10.3.2 Rio Patch 2* | *2019.08.09* | macOS debugging fix |
+| [[D26.RIO.10.3.2.1]] | *10.3.2 Rio Patch 1* | *2019.08.08* | Runtime packages compatiblity fix |
+| [[D26.RIO.10.3.2.0]] | **10.3.2 Delphi Rio Update 2** | **2019.07.18** | - **macOS 64-bit platform support added** <br> - Major IDE Optimizations <br> - Android FireBase Push Notification support |
+| [[D26.RIO.10.3.1.1]] | New FMXLinux Bundle | 2019.06.25 | - **Linux client platform support added** via 3rd party tool <br> - Included with Enterprise+Architect license |
+| [[D26.RIO.10.3.1.0]] | **10.3.1 Delphi Rio Update 1** | **2019.02.14** | - OS12, iPhoneX expanded support <br> - 3rd party tools integrated: Bookmarks + Navigator |
+| [[D26.RIO.10.3.0.3]] | *10.3.0 Rio Patch 3* | *2018.12.14* | RAD Server database migration fix |
+| [[D26.RIO.10.3.0.2]] | *10.3.0 Rio Patch 2* | *2018.12.14* | IDE and UWP app+Android NDK config fixes |
+| [[D26.RIO.10.3.0.1]] | *10.3.0 Rio Patch 1* | *2018.12.05* | Missing files patch |
+| [[D26.RIO.10.3.0.0]] | **10.3.0 Delphi Rio** | **2018.11.21** | - **iOS12 platform support added** <br> - Inline variables introduced<br> - Android z-order + native controls <br> - 3rd party tool (partially) integrated: IDE Fix Pack |
