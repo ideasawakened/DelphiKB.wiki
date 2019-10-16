@@ -2,6 +2,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights |
 | ------------- | ------------- | ------------- | ------------- |
+| [[D26.RIO.10.3.3.0]] | **10.3.3 Delphi Rio Update 3** | _when its ready_ |  - **Android 64-bit platform support to be added** |
 | [[D26.RIO.10.3.2.5]] | *10.3.2 Rio Patch 5* | *2019.09.25* | Win32 debugging fix |
 | [[D26.RIO.10.3.2.4]] | *10.3.2 Rio Patch 4* | *2019.08.13* | Building changed files fix |
 | [[D26.RIO.10.3.2.3]] | *10.3.2 Rio Patch 3* | *2019.08.13* | Toolchain/debugger fixes |
