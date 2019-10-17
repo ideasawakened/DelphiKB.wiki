@@ -18,4 +18,4 @@ Related: [[Home]]
 | ... |  | |  |
 | [[D01.Delphi.1.47.136.0]] | **Delphi Upgrade** | **1995.08.24** | - Mainly a bug fix release |
 | [[D01.Delphi.1.00]] | **Delphi CD Release** | **1995.02.05** | - Available on CD-ROM |
-| [[D01.Delphi.1]] | **Delphi** | ~1995 | - **Windows 3.1 platform support** <br> - 16-bit native code <br> - Client/Server package |
+| [[D01.Delphi.1.47.135.0]] | **Delphi 1** | ~1995 | - **Windows 3.1 platform support** <br> - 16-bit native code <br> - Client/Server package |
