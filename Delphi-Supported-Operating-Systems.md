@@ -8,5 +8,5 @@ Target Platforms Supported:
 * macOS (32 & 64-bit)  (10.13,10.14,10.15)
 * iOS (10,11,12)
 * Android (32-bit) (64-bit due in [Delphi Rio - Update 3](D26.RIO.10.3.3.0))  
-  * Client side via licensed third party tool (FMXLinux) in Android 5,6,7,8,9
+  * Client side via licensed third party tool [FMXLinux](Third-Party-Tool,--FMXLinux) in Android 5,6,7,8,9
   * Native server-side support in Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, RedHat Enterprise Linux (version 7)
