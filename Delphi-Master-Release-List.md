@@ -16,5 +16,5 @@ Related: [[Home]]
 | [[D26.RIO.10.3.0.1]] | *10.3 Rio Patch 1* | *2018.12.05* | Missing files patch |
 | [[D26.RIO.10.3.0.0]] | **10.3 Delphi Rio** | **2018.11.21** | - **iOS12 platform support added** <br> - Inline variables introduced<br> - Android z-order + native controls <br> - 3rd party tool (partially) integrated: IDE Fix Pack |
 | ... |  | |  |
-| [[D01.Delphi 1.1]] | **Delphi 1 Update** | **1995.08.24** | - Mainly a bug fix release |
-| [[D01.Delphi 1]] | **Delphi 1** | ~1995.02 | - **Windows 3.1 platform support** <br> - 16-bit native code <br> - Client/Server package |
+| [[D01.Delphi-1.1]] | **Delphi 1 Update** | **1995.08.24** | - Mainly a bug fix release |
+| [[D01.Delphi-1]] | **Delphi 1** | ~1995.02 | - **Windows 3.1 platform support** <br> - 16-bit native code <br> - Client/Server package |
