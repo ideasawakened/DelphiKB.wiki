@@ -1,6 +1,7 @@
 ##  Main Pages
 
 * [[Delphi Master Release List]]
+* [[Delphi Feature List]]
 * [[Delphi Related External Links]]
 
 
