@@ -3,7 +3,7 @@ Related: [[Home]]
 | fqrn | Release| Date Released | Highlights |
 | ------------- | ------------- | ------------- | ------------- |
 | [[D26.RIO.10.3.3.0]] | **10.3.3 Delphi Rio Update 3** | _"when its ready"_ |  - **Android 64-bit platform support to be added** <br> - **iOS 13 & macOS Catalina platform Support to be added** <br> - RAD Server Deployment with Docker <br> - New Downloads/Licensing Portal |
-| [[D26.RIO.10.3.2.6]] | New Enterprise Connectors Bundle | 2019.10.23 | - CData Enterprise Connectors subscription license now included with Enterprise and Architect licenses |
+| [[D26.RIO.10.3.2.6]] | New Enterprise Connectors Bundle | 2019.10.23 | CData Enterprise Connectors subscription license now included with Enterprise and Architect licenses |
 | [[D26.RIO.10.3.2.5]] | *10.3.2 Rio Patch 5* | *2019.09.25* | Win32 debugging fix |
 | [[D26.RIO.10.3.2.4]] | *10.3.2 Rio Patch 4* | *2019.08.13* | Building changed files fix |
 | [[D26.RIO.10.3.2.3]] | *10.3.2 Rio Patch 3* | *2019.08.13* | Toolchain/debugger fixes |
