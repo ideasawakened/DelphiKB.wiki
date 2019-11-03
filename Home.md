@@ -2,7 +2,7 @@
 
 * [[Delphi Master Release List]]
 * [[Delphi Feature List]]
-* [[Delphi Tools and Components]]
+* [[Delphi Related Tools and Components]]
 * [[Delphi Related External Links]]
 
 
