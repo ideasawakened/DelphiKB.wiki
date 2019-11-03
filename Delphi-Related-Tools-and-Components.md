@@ -10,3 +10,10 @@ https://github.com/MahdiSafsafi/DDetours
 Detours is a software package for monitoring and instrumenting API calls on Windows. It is distributed in source code form.
 https://github.com/microsoft/Detours
 
+## InterBase
+* `2019-10-30` **Blog Post** from Marco Cantu: [InterBase Change Views Patent Granted](https://community.idera.com/developer-tools/b/blog/posts/interbase-change-views-patent-granted)
+The patent request was originally filed in 2014, in advance of the feature’s general availability in 2015.
+* `2015-03-06` **Youtube Video** from Stephen Ball: [Skill Sprint: InterBase XE7 with Change Views](https://youtu.be/h5E1QvZ1rG8) 25 minute presentation, 15 minute Q&A
+* `2015-02-07` **Blog Post** from Stephen Ball: [PART 3 – USING A CHANGE VIEW](https://delphiaball.co.uk/2015/02/07/using-interbase-change-views/)
+* `2015-02-06` **Blog Post** from Stephen Ball: [PART 2 – CREATING A CHANGE VIEW](https://delphiaball.co.uk/2015/02/06/interbase-change-views-part-2-creating-change-view/)
+* `2015-02-06` **Blog Post** from Stephen Ball: [PART 1 – WHAT IS A CHANGE VIEW](https://delphiaball.co.uk/2015/02/06/interbase-change-views-part-1/)
