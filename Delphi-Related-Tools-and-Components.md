@@ -6,6 +6,12 @@ https://github.com/MahdiSafsafi/DDetours
 * [Main wiki doc](https://github.com/MahdiSafsafi/DDetours/blob/wiki/DDetours.md)
 * [Whats new in V2](https://github.com/MahdiSafsafi/DDetours/blob/wiki/Version2.md)
 
+## madCodeHook library
+madCodeHook offers everything you need to hook code (mostly APIs) in all 32 and 64 bit Windows operating systems from Windows 2000 to Windows 10. You can choose if you want to hook APIs in your own process, or in a specific target process, or system wide
+* Product page: http://madshi.net/madCodeHookDescription.htm
+* Forum: http://forum.madshi.net/viewforum.php?f=7
+* Help: http://help.madshi.net/madCodeHook.htm
+
 ## Microsoft Detours library
 Detours is a software package for monitoring and instrumenting API calls on Windows. It is distributed in source code form.
 https://github.com/microsoft/Detours
