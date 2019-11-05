@@ -23,3 +23,7 @@ The patent request was originally filed in 2014, in advance of the feature’s g
 * `2015-02-07` **Blog Post** from Stephen Ball: [PART 3 – USING A CHANGE VIEW](https://delphiaball.co.uk/2015/02/07/using-interbase-change-views/)
 * `2015-02-06` **Blog Post** from Stephen Ball: [PART 2 – CREATING A CHANGE VIEW](https://delphiaball.co.uk/2015/02/06/interbase-change-views-part-2-creating-change-view/)
 * `2015-02-06` **Blog Post** from Stephen Ball: [PART 1 – WHAT IS A CHANGE VIEW](https://delphiaball.co.uk/2015/02/06/interbase-change-views-part-1/)
+
+
+Many others...
+https://uberpdf.org/
