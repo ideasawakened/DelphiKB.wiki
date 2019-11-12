@@ -5,5 +5,10 @@ Parent: [[Home]]
   * FMX: Cross-platform support
 * Native compilers for cross platform development
   * See [[Delphi Supported Operating Systems]]
+* TTaskbar component: _Avoid_
+  * https://stackoverflow.com/questions/31698788/ttaskbar-incompatibility
+  * https://stackoverflow.com/questions/34427903/what-is-the-proper-way-to-create-ttaskbar-instance-at-runtime
+  * https://community.idera.com/developer-tools/programming-languages/f/delphi-language/70556/ttaskbar-throws-etaskbarexception-could-not-register-tab/90788#90788
+  * Possible alternative: https://github.com/chaosben/theunknownones/wiki/TaskbarListComponents
 * Inline variable definitions - as of 10.3 Rio
   * `2018-11-02` **grijjy.com blog post** [Inline variables can increase performance](https://blog.grijjy.com/2018/11/02/inline-variables-can-increase-performance/)
