@@ -26,6 +26,7 @@ Detours is a software package for monitoring and instrumenting API calls on Wind
 https://github.com/microsoft/Detours
 
 ## InterBase
+* `2019-11-15` **Blog Post** by Marco Cantu: [InterBase 2020 Released](http://blog.marcocantu.com/blog/2019-november-ib2020-released.html) TableSpaces is a big new feature.  [Detailed Community Blog Post](https://community.idera.com/developer-tools/b/blog/posts/interbase-2020-released-by-embarcadero)
 * `2019-10-30` **Blog Post** by Marco Cantu: [InterBase Change Views Patent Granted](https://community.idera.com/developer-tools/b/blog/posts/interbase-change-views-patent-granted)
 The patent request was originally filed in 2014, in advance of the feature’s general availability in 2015.
 * `2015-03-06` **Youtube Video** by Stephen Ball: [Skill Sprint: InterBase XE7 with Change Views](https://youtu.be/h5E1QvZ1rG8) 25 minute presentation, 15 minute Q&A
