@@ -7,7 +7,7 @@ https://github.com/MahdiSafsafi/DDetours
 * [Whats new in V2](https://github.com/MahdiSafsafi/DDetours/blob/wiki/Version2.md)
 
 ## FixInsight static code analysis
-TMS FixInishgt: Code analysis tool for Delphi developers that detects issues in Delphi source code. [Product Page](https://www.tmssoftware.com/site/fixinsight.asp)
+TMS FixInisght: Code analysis tool for Delphi developers that detects issues in Delphi source code. [Product Page](https://www.tmssoftware.com/site/fixinsight.asp)
 * `2017-05-11` **YouTube Video (spanish)** Product review by Jhonny Suarez, Embarcadero MVP. Admin of PuroDelphi.com  [FixInsight, a plugin to do things right](https://youtu.be/rW1SJRH54Fo)
 * `2017-05-03` **Blog Post (spanish)** Product review by Jhonny Suarez, PuroDelphi.com. [FixInsight, a plugin to do things right](https://purodelphi.com/2017/05/03/tms-fixinsight-un-plugin-para-hacer-bien-las-cosas)
 * `2017-03-21` **YouTube video** by Roman Yankovsky, TMS Software.  Embarcadero CodeRage XI [Finding bugs with static code analysis](https://youtu.be/Ix3fgE26IuI)
@@ -24,6 +24,10 @@ madCodeHook offers everything you need to hook code (mostly APIs) in all 32 and 
 ## Microsoft Detours library
 Detours is a software package for monitoring and instrumenting API calls on Windows. It is distributed in source code form.
 https://github.com/microsoft/Detours
+
+## Pascal Expert
+Delphi IDE plugin for code analysis. [Product Page](https://www.peganza.com/products_pex.html)
+* `2019-11-18` **Blog Post** [Product Review: Pascal Expert](https://www.ideasawakened.com/post/product-review-pascal-expert)
 
 ## InterBase
 * `2019-11-15` **Blog Post** by Marco Cantu: [InterBase 2020 Released](http://blog.marcocantu.com/blog/2019-november-ib2020-released.html) TableSpaces is a big new feature.  [Detailed Community Blog Post](https://community.idera.com/developer-tools/b/blog/posts/interbase-2020-released-by-embarcadero)
