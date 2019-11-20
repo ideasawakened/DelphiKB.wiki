@@ -5,6 +5,8 @@ Parent: [[Home]]
   * FMX: Cross-platform support
 * Native compilers for cross platform development
   * See [[Delphi Supported Operating Systems]]
+* TMultiView (FMX)
+  * `2015-09-09` **Blog Post** by Sarina DuPont [New Windows 10 TMultiView Mode](https://community.idera.com/developer-tools/b/blog/posts/using-the-new-windows-10-tmultiview-mode-in-your-firemonkey-applications)
 * TTaskbar component: _Avoid_
   * https://stackoverflow.com/questions/31698788/ttaskbar-incompatibility
   * https://stackoverflow.com/questions/34427903/what-is-the-proper-way-to-create-ttaskbar-instance-at-runtime
