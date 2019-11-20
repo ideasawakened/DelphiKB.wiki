@@ -7,6 +7,9 @@ Parent: [[Home]]
   * See [[Delphi Supported Operating Systems]]
 * TMultiView (FMX)
   * `2015-09-09` **Blog Post** by Sarina DuPont [New Windows 10 TMultiView Mode](https://community.idera.com/developer-tools/b/blog/posts/using-the-new-windows-10-tmultiview-mode-in-your-firemonkey-applications)
+* TSplitView (VCL)
+  * `2016-05-09` **YouTube Video** by Embarcadero [Show and Hide Transient Content in Your VCL UI Using TSplitView and C++Builder](https://youtu.be/3hUG8o7PpCU)
+  * `2015-09-02` **Blog Post** by Sarina DuPost [New Windows 10 VCL UI Controls](https://community.idera.com/developer-tools/b/blog/posts/getting-started-with-the-new-windows-10-vcl-ui-controls-in-rad-studio-10-seattle)
 * TTaskbar component: _Avoid_
   * https://stackoverflow.com/questions/31698788/ttaskbar-incompatibility
   * https://stackoverflow.com/questions/34427903/what-is-the-proper-way-to-create-ttaskbar-instance-at-runtime
