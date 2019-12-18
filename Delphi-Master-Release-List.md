@@ -3,6 +3,10 @@ Related: [[Home]]
 | fqrn | Release| Date Released | Highlights |
 | ------------- | ------------- | ------------- | ------------- |
 | [[D27.Next.10.4.0.0]] | *10.4 Next Major Release* | *when its ready* | - Mobile platform changed to use traditional memory model |
+| [[D26.RIO.10.3.3.5]] | *10.3.3 Rio Patch 5* | *2019.12.13* | IDE and VCL Patch |
+| [[D26.RIO.10.3.3.4]] | *10.3.3 Rio Patch 4* | *2019.12.06* | localization patch (JA) |
+| [[D26.RIO.10.3.3.3]] | *10.3.3 Rio Patch 3* | *2019.12.06* | localization patch (DE/FR) |
+| [[D26.RIO.10.3.3.2]] | *10.3.3 Rio Patch 2* | *2019.12.05* | iOS Linking Patch |
 | [[D26.RIO.10.3.3.1]] | *10.3.3 Rio Patch 1* | *2019.11.21* | iOS 13 Dark Theme Patch |
 | [[D26.RIO.10.3.3.0]] | **10.3.3 Delphi Rio Update 3** | **2019.11.21** |  - **Android 64-bit platform support added** <br> - **iOS 13 & macOS Catalina platform Support added** <br> - RAD Server Deployment with Docker |
 | [[D26.RIO.10.3.2.6]] | New Enterprise Connectors Bundle | 2019.10.23 | CData Enterprise Connectors subscription license now included with Enterprise and Architect licenses |
