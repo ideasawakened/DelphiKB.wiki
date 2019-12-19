@@ -2,7 +2,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights |
 | ------------- | ------------- | ------------- | ------------- |
-| [[D27.Next.10.4.0.0]] | *10.4 Next Major Release* | *when its ready* | - Mobile platform changed to use traditional memory model |
+| [[D27.Next.10.4.0.0]] | **10.4 Next Major Release** | *when its ready* | - Mobile platform changed to use traditional memory model |
 | [[D26.RIO.10.3.3.6]] | *10.3.3 Rio Patch 6* | *2019.12.13* | Android Debugger Patch |
 | [[D26.RIO.10.3.3.5]] | *10.3.3 Rio Patch 5* | *2019.12.13* | IDE and VCL Patch |
 | [[D26.RIO.10.3.3.4]] | *10.3.3 Rio Patch 4* | *2019.12.06* | localization patch (JA) |
