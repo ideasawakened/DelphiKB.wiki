@@ -2,6 +2,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights |
 | ------------- | ------------- | ------------- | ------------- |
+| [[D27.Sydney.10.4.0.0]] | **10.4 Sydney** | *soon* | - Completely reworked Code Insight with Language Server Protocol to fix all Error Insight issues and provide robust code search capabilities <br> - Mobile platform changed to use traditional memory model <br> - VCL Styles High DPI support |
 | [[D27.Next.10.4.0.0]] | **10.4 Next Major Release** | *when its ready* | - Mobile platform changed to use traditional memory model |
 | [[D26.RIO.10.3.3.11]] | *10.3.3 Rio Patch 11* | *2020.02.25* | RAD Studio 10.3.3 Open Array Patch |
 | [[D26.RIO.10.3.3.10]] | *10.3.3 Rio Patch 10* | *2020.02.25* | RAD Studio 10.3.3 Midas.dll Patch |
