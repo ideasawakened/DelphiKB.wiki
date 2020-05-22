@@ -6,6 +6,8 @@ https://github.com/MahdiSafsafi/DDetours
 * [Main wiki doc](https://github.com/MahdiSafsafi/DDetours/blob/wiki/DDetours.md)
 * [Whats new in V2](https://github.com/MahdiSafsafi/DDetours/blob/wiki/Version2.md)
 
+----
+
 ## FixInsight static code analysis
 TMS FixInisght: Code analysis tool for Delphi developers that detects issues in Delphi source code. [Product Page](https://www.tmssoftware.com/site/fixinsight.asp)
 * `2017-05-11` **YouTube Video (spanish)** Product review by Jhonny Suarez, Embarcadero MVP. Admin of PuroDelphi.com  [FixInsight, a plugin to do things right](https://youtu.be/rW1SJRH54Fo)
@@ -15,19 +17,7 @@ TMS FixInisght: Code analysis tool for Delphi developers that detects issues in 
 * `2015-07-29` **YouTube video (russian)** by Roman Yankovsky, SourceOddity.com. Embarcadero Webinar [Using Static Analysis FixInsight to Improve Delphi Code Quality](https://youtu.be/A2R34URarpA)  Includes 15 minute Q&A led by Denis Vasilyev and Roman Yankovsky.
 * `2015-02-17` **Blog post** Product review by David Millington, Parnassus. [Review: FixInsight by SourceOddity](https://parnassus.co/review-fixinsight-sourceoddity/)
 
-## madCodeHook library
-madCodeHook offers everything you need to hook code (mostly APIs) in all 32 and 64 bit Windows operating systems from Windows 2000 to Windows 10. You can choose if you want to hook APIs in your own process, or in a specific target process, or system wide
-* Product page: http://madshi.net/madCodeHookDescription.htm
-* Forum: http://forum.madshi.net/viewforum.php?f=7
-* Help: http://help.madshi.net/madCodeHook.htm
-
-## Microsoft Detours library
-Detours is a software package for monitoring and instrumenting API calls on Windows. It is distributed in source code form.
-https://github.com/microsoft/Detours
-
-## Pascal Expert
-Delphi IDE plugin for code analysis. [Product Page](https://www.peganza.com/products_pex.html)
-* `2019-11-18` **Blog Post** [Product Review: Pascal Expert](https://www.ideasawakened.com/post/product-review-pascal-expert)
+----
 
 ## InterBase
 * `2020-05-19` **Blog Post** by MT Kelly: [Getting Started with InterBase for RAD Users](https://community.idera.com/developer-tools/b/blog/posts/getting-started-with-interbase-for-rad-users)
@@ -39,6 +29,25 @@ The patent request was originally filed in 2014, in advance of the feature’s g
 * `2015-02-06` **Blog Post** by Stephen Ball: [PART 2 – CREATING A CHANGE VIEW](https://delphiaball.co.uk/2015/02/06/interbase-change-views-part-2-creating-change-view/)
 * `2015-02-06` **Blog Post** by Stephen Ball: [PART 1 – WHAT IS A CHANGE VIEW](https://delphiaball.co.uk/2015/02/06/interbase-change-views-part-1/)
 
+----
+
+## madCodeHook library
+madCodeHook offers everything you need to hook code (mostly APIs) in all 32 and 64 bit Windows operating systems from Windows 2000 to Windows 10. You can choose if you want to hook APIs in your own process, or in a specific target process, or system wide
+* Product page: http://madshi.net/madCodeHookDescription.htm
+* Forum: http://forum.madshi.net/viewforum.php?f=7
+* Help: http://help.madshi.net/madCodeHook.htm
+
+----
+
+## Microsoft Detours library
+Detours is a software package for monitoring and instrumenting API calls on Windows. It is distributed in source code form.
+https://github.com/microsoft/Detours
+
+## Pascal Expert
+Delphi IDE plugin for code analysis. [Product Page](https://www.peganza.com/products_pex.html)
+* `2019-11-18` **Blog Post** [Product Review: Pascal Expert](https://www.ideasawakened.com/post/product-review-pascal-expert)
+
+----
 
 Many others...
 https://uberpdf.org/
