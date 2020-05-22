@@ -1,3 +1,5 @@
+* Child page: [CodeSite Logging System](https://github.com/ideasawakened/DelphiKB/wiki/Delphi-Tool:-CodeSite-Logging-System)
+
 ## Delphi Detours library
 Library allowing to hook Delphi and Windows API functions. It provides an easy way to insert and remove hook.
 https://github.com/MahdiSafsafi/DDetours
