@@ -1,6 +1,6 @@
 Related: [[Home]]
 
-See also: [[Future Releases]] for page dedicated to future releases
+See also: [Future Releases](https://github.com/ideasawakened/DelphiKB/wiki/Future-Releases-for-RAD-Studio-and-Delphi) for page dedicated to future releases
 
 | fqrn | Release| Date Released | Highlights |
 | ------------- | ------------- | ------------- | ------------- |
