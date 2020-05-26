@@ -1,3 +1,5 @@
+Related: [[Delphi Master Release List]]
+
 ## _Anticipated_ New Features 10.4.1+
 - iOS 13 simulator support
 - MSIX app packaging format support
