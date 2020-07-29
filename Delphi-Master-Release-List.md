@@ -7,7 +7,7 @@ See also: [Future Releases](https://github.com/ideasawakened/DelphiKB/wiki/Futur
 | [[D27.SYDNEY.10.4.0.3]] | *10.4 Sydney Patch 3* | *2020.07.26* | VCL Grids fix, C++ Builder corrections |
 | [[D27.SYDNEY.10.4.0.2]] | *10.4 Sydney Patch 2* | *2020.07.17* | Compiler, IDE and the new LSP-based Code Insight fixes |
 | [[D27.SYDNEY.10.4.0.1]] | *10.4 Sydney Patch 1* | *2020.05.26* | Missing files from installer Patch |
-| [[D27.Sydney.10.4.0.0]] | **10.4 Sydney** | *2020.05.26* | - Completely reworked Code Insight with Language Server Protocol to fix all Error Insight issues and provide robust code search capabilities <br> - Mobile platform changed to use traditional memory model <br> - VCL Styles High DPI support |
+| [[D27.SYDNEY.10.4.0.0]] | **10.4 Sydney** | *2020.05.26* | - Completely reworked Code Insight with Language Server Protocol to fix all Error Insight issues and provide robust code search capabilities <br> - Mobile platform changed to use traditional memory model <br> - VCL Styles High DPI support |
 | [[D26.RIO.10.3.3.11]] | *10.3.3 Rio Patch 11* | *2020.02.25* | RAD Studio 10.3.3 Open Array Patch |
 | [[D26.RIO.10.3.3.10]] | *10.3.3 Rio Patch 10* | *2020.02.25* | RAD Studio 10.3.3 Midas.dll Patch |
 | [[D26.RIO.10.3.3.9]] | *10.3.3 Rio Patch 9* | *2020.01.17* | RAD Studio 10.3.3 iPhone XS and XR Debugging Patch |
