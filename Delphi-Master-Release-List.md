@@ -4,6 +4,7 @@ See also: [Future Releases](https://github.com/ideasawakened/DelphiKB/wiki/Futur
 
 | fqrn | Release| Date Released | Highlights |
 | ------------- | ------------- | ------------- | ------------- |
+| [[D27.SYDNEY.10.4.0.3]] | *10.4 Sydney Patch 3* | *2020.07.26* | VCL Grids fix, C++ Builder corrections |
 | [[D27.SYDNEY.10.4.0.2]] | *10.4 Sydney Patch 2* | *2020.07.17* | Compiler, IDE and the new LSP-based Code Insight fixes |
 | [[D27.SYDNEY.10.4.0.1]] | *10.4 Sydney Patch 1* | *2020.05.26* | Missing files from installer Patch |
 | [[D27.Sydney.10.4.0.0]] | **10.4 Sydney** | *2020.05.26* | - Completely reworked Code Insight with Language Server Protocol to fix all Error Insight issues and provide robust code search capabilities <br> - Mobile platform changed to use traditional memory model <br> - VCL Styles High DPI support |
