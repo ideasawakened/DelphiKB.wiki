@@ -4,7 +4,7 @@ See also: [Future Releases](https://github.com/ideasawakened/DelphiKB/wiki/Futur
 
 | fqrn | Release| Date Released | Highlights |
 | ------------- | ------------- | ------------- | ------------- |
-| [[D27.SYDNEY.10.4.1.0]] | **10.4.1 Delphi Sydney Update 1** | **2020.09.02** | This release is strictly forcused on many quality improvements |
+| [[D27.SYDNEY.10.4.1.0]] | **10.4.1 Delphi Sydney Update 1** | **2020.09.02** | This release is mostly forcused on many quality improvements along with a few new features |
 | [[D27.SYDNEY.10.4.0.3]] | *10.4 Sydney Patch 3* | *2020.07.26* | VCL Grids fix, C++ Builder corrections |
 | [[D27.SYDNEY.10.4.0.2]] | *10.4 Sydney Patch 2* | *2020.07.17* | Compiler, IDE and the new LSP-based Code Insight fixes |
 | [[D27.SYDNEY.10.4.0.1]] | *10.4 Sydney Patch 1* | *2020.05.26* | Missing files from installer Patch |
