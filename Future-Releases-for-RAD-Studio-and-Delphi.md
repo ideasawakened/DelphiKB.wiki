@@ -1,13 +1,79 @@
 Related: [[Delphi Master Release List]]
 
-## _Anticipated_ New Features 10.4.1+
-- iOS 13 simulator support
+## Current Status
+![RAD Studio Today](https://github.com/ideasawakened/DelphiKB/blob/master/library/Delphi%20Roadmap/RAD2020roadmap03-9107368.png)
+
+## Links
+
+* `2020.11.17` **Blog** by Marco Cantu [RAD Studio Roadmap November 2020](https://blogs.embarcadero.com/rad-studio-roadmap-november-2020)
+* `2020.11.17` **Blog** by Marco Cantu, David Millington and Sarina DuPont [RAD Studio November 2020 Roadmap PM Commentary](https://blogs.embarcadero.com/rad-studio-november-2020-roadmap-pm-commentary/)
+
+## Latest Roadmap
+![10.5 Roadmap](https://github.com/ideasawakened/DelphiKB/blob/master/library/Delphi%20Roadmap/RAD%20Studio%20CY20-21%20Roadmap_20201117.png)
+
+
+
+## _Anticipated_ New Features 10.4.2
+- Targeted for first part of calendar year 2021
 - MSIX app packaging format support
+- Two new VCL native Windows controls
+  - Highly optimized virtual list view
+  - Numeric input control similar to the WinUI NumberBox platform control
+- Mutli-Tier and Cloud Integration Improvements
+  - Focus on DataSnap
+  - Cloud Integration
+- Migration Tool Enhancements
+- Third color theme choice added to IDE - 'retro' traditional grey look
+- Complete platform support for:
+  - iOS 14 and iPadOS 14 (Delphi and C++)
+  - macOS 11.0 Big Sur (Intel)(Delphi)
+  - Android 11 (Delphi)
+- Quality focus areas:
+  - C++ Toolchain
+  - Delphi Compiler
+  - LSP (Delphi & C++) and CodeInsight
+    - Ctrl-Click on 'inherited' feature
+  - SOAP client and WSDL import tool
+  - Parallel Library (PPL)
+  - IDE Project Settings
+  - VCL Styles and HighDPI Styles
+  - FireMonkey improvements
+    - TMemo enhanced further
+    - Metal GPU library
+    - Reworked sensor management in Android
+    - Better support for variety of Android devices
+
+
+
+## _Anticipated_ New Features 10.5
+
+- Delphi Language Extensions
 - Consolidation of multiple debuggers
-- Full high-DPI support in IDE
+- Improved Delphi language support for LLDB
+- Math Performance Improvements
+- "Significant work" around high-DPI support in IDE, target of "Full" HighDPI support
+- VCL Style support in the designer
+- FireMonkey Designer improvements
+  - Fill in missing features like alignment guides
+- Multi-developer productivity
+- IDE Onboarding Experience
+- Improvements to the IDE source control integrations 
+- Command-line tools installer for Windows
+  - Intended for build-server targets (no longer need full IDE on build server)
+- C++ Visual Assist support
+- C++ new Win64 Linker
+- New target platform: macOS ARM (based on Apple Silicon CPUs)
+- Quality focus areas:
+  - VCL
+  - FireMonkey
+  - C++ Toolchain
+  - Delphi Compiler
+  - Data Connectivity
+  - RAD Server
 
-* `2020-07-21` Public beta test invitations sent out.  10.4.1 is code named `Foraker`
+![Future Research Areas](https://github.com/ideasawakened/DelphiKB/blob/master/library/Delphi%20Roadmap/RAD2020roadmap10-9884609.png)
 
-## Images
+
+### Older roadmap
 ![10.4 Roadmap](https://github.com/ideasawakened/DelphiKB/blob/master/library/D27.10.4/0675.August2019roadmap.png "August 2019 Roadmap")
 
