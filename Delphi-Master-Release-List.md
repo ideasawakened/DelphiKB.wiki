@@ -6,7 +6,7 @@ Related: [[Home]]
 | fqrn | Release| Date Released | Highlights |
 | ------------- | ------------- | ------------- | ------------- |
 | [[D27.SYDNEY.10.4.1.3]] | *10.4.1 Sydney Patch 3* | *2020.11.25* | Support for XCode 12, iOS 14 and macOS 11 Big Sur (Intel): these are operating systems and tools which were not available when 10.4.1 shipped. |
-| [[D27.SYDNEY.10.4.1.2]] | *10.4.1 Sydney Patch 2* | *2020.11.09* | Same as Patch 1, but for the Enterprise Edition for Linux compiler |
+| [[D27.SYDNEY.10.4.1.2]] | *10.4.1 Sydney Patch 2* | *2020.11.09* | Same as Patch 1, but for the Linux compiler in the Enterprise Edition |
 | [[D27.SYDNEY.10.4.1.1]] | *10.4.1 Sydney Patch 1* | *2020.11.09* | Code Insight performance improvements + data layout issues with specific alignments fixed |
 | [[D27.SYDNEY.10.4.1.0]] | **10.4.1 Delphi Sydney Update 1** | **2020.09.02** | This release is mostly forcused on many quality improvements along with a few new features |
 | [[D27.SYDNEY.10.4.0.3]] | *10.4 Sydney Patch 3* | *2020.07.26* | VCL Grids fix, C++ Builder corrections |
