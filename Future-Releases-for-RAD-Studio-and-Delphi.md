@@ -5,6 +5,10 @@ Related: [[Delphi Master Release List]]
 
 ## Links
 
+* `2020.12.08` **Blog** By Sarina DuPont [Delphi and C++Builder 10.4.2 Beta Invite for Update Subscription Customers](https://blogs.embarcadero.com/delphi-and-cbuilder-10-4-2-beta-invite-for-update-subscription-customers/)
+  * 10.4.2 CodeName **Hunter**
+  * [Beta sign-up form](https://docs.google.com/forms/d/e/1FAIpQLSfyyrATqyT4TE4OIkqWdb2SMZuVcRw_dkaJple6VocQYefvBw/viewform) available until December 15, 2020.
+  * Once form submitted, you will receive a follow-up email in the second half of December with a link to electronically sign the Hunter Beta NDA.
 * `2020.11.17` **Blog** by Marco Cantu [RAD Studio Roadmap November 2020](https://blogs.embarcadero.com/rad-studio-roadmap-november-2020)
 * `2020.11.17` **Blog** by Marco Cantu, David Millington and Sarina DuPont [RAD Studio November 2020 Roadmap PM Commentary](https://blogs.embarcadero.com/rad-studio-november-2020-roadmap-pm-commentary/)
 
