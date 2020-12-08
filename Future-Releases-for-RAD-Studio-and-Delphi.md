@@ -15,6 +15,8 @@ Related: [[Delphi Master Release List]]
 ## Latest Roadmap
 ![10.5 Roadmap](https://github.com/ideasawakened/DelphiKB/blob/master/library/Delphi%20Roadmap/RAD%20Studio%20CY20-21%20Roadmap_20201117.png)
 
+## 10.4.2 Beta, codenamed Hunter
+![10.4.2 Hunter](https://raw.githubusercontent.com/ideasawakened/DelphiKB/master/library/Delphi%20Roadmap/Delphi_10.4.2_Hunter.png)
 
 
 ## _Anticipated_ New Features 10.4.2
