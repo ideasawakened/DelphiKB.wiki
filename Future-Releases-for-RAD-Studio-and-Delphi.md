@@ -50,6 +50,9 @@ Related: [[Delphi Master Release List]]
     - Better support for variety of Android devices
 
 
+## Screen shot from 10.4.2 Beta
+Edit both the designtime form and its code at the same time, in the two windows
+![Edit form and code at the same time](https://github.com/ideasawakened/DelphiKB/blob/master/library/Delphi%20Roadmap/10.4.2BetaImage_EditFormAndCodeSameTime.jpg)
 
 ## _Anticipated_ New Features 10.5
 
