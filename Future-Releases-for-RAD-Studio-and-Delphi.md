@@ -5,6 +5,10 @@ Related: [[Delphi Master Release List]]
 
 ## Links
 
+* `2020.12.29` **Blog** By Kyle Wheeler [New Years Resolution: Learn. Teach. Repeat.](https://blogs.embarcadero.com/new-years-resolution-learn-teach-repeat)
+  * 10.4.2 will provide more quality improvements, completing the LSP upgrade effort and addressing many other productivity areas.
+  * 10.4.2, 10.5, and possibly 10.5.1 is anticipated to be released in 2021
+  
 * `2020.12.14` **Blog** By Marco Cantu [RAD Studio 10.4.2 Beta and a Teaser Image](https://blog.marcocantu.com/blog/2020-december-rad1042-beta-teaser.html)
 
 * `2020.12.08` **Blog** By Sarina DuPont [Delphi and C++Builder 10.4.2 Beta Invite for Update Subscription Customers](https://blogs.embarcadero.com/delphi-and-cbuilder-10-4-2-beta-invite-for-update-subscription-customers/)
