@@ -4,6 +4,15 @@ Related: [[Delphi Master Release List]]
 ![RAD Studio Today](https://github.com/ideasawakened/DelphiKB/blob/master/library/Delphi%20Roadmap/RAD2020roadmap03-9107368.png)
 
 ## Links
+* `2020.02.18` **Tweet** by David Millington [Great stuff coming in 10.4.2!](https://github.com/ideasawakened/DelphiKB/wiki/Future-Releases-for-RAD-Studio-and-Delphi)
+  * Coding. Designing. Coding... and designing?
+  * Where is 'inherited'?
+  * Mist
+
+* `2020.02.17` **Blog** by Jim McKeeth [What’s Coming in 10.4.2 Sydney](https://blogs.embarcadero.com/whats-coming-in-10-4-2-sydney/)
+  * Wed, Feb 24, 2021, 09:00 AM CST / 1500 GMT
+  * Wed, Feb 24, 2021, 12:00 PM CST / 1800 GMT
+  * Wed, Feb 24, 2021, 07:00 PM CST / 0100 GMT d+1
 
 * `2020.12.29` **Blog** By Kyle Wheeler [New Years Resolution: Learn. Teach. Repeat.](https://blogs.embarcadero.com/new-years-resolution-learn-teach-repeat)
   * 10.4.2 will provide more quality improvements, completing the LSP upgrade effort and addressing many other productivity areas.
