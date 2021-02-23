@@ -4,12 +4,16 @@ Related: [[Delphi Master Release List]]
 ![RAD Studio Today](https://github.com/ideasawakened/DelphiKB/blob/master/library/Delphi%20Roadmap/RAD2020roadmap03-9107368.png)
 
 ## Links
+* `2020.02.23` **Blog** by Marco Cantu [Two New VCL Controls Coming in RAD Studio 10.4.2](https://blog.marcocantu.com/blog/2021-february-new-vcl-controls-1042.html)
+  * `TControlList` virtualized list control (along with TControlListButton which is similar to TSpeedButton that can use with the new TControlList)
+  * `TNumberBox` Modern numeric input control including simple expression evaluation (inline calculations of basic equations such as multiplication, division, addition, and subtraction)
+
 * `2020.02.18` **Tweet** by David Millington [Great stuff coming in 10.4.2!](https://github.com/ideasawakened/DelphiKB/wiki/Future-Releases-for-RAD-Studio-and-Delphi)
   * Coding. Designing. Coding... and designing?
   * Where is 'inherited'?
   * Mist
 
-* `2020.02.17` **Blog** by Jim McKeeth [What’s Coming in 10.4.2 Sydney](https://blogs.embarcadero.com/whats-coming-in-10-4-2-sydney/)
+* `2020.02.17` **Blog** by Jim McKeeth [What’s Coming in 10.4.2 Sydney Webinar](https://blogs.embarcadero.com/whats-coming-in-10-4-2-sydney/)
   * Wed, Feb 24, 2021, 09:00 AM CST / 1500 GMT
   * Wed, Feb 24, 2021, 12:00 PM CST / 1800 GMT
   * Wed, Feb 24, 2021, 07:00 PM CST / 0100 GMT d+1
