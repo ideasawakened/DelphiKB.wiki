@@ -5,7 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[D27.SYDNEY.10.4.2.0]] | **10.4.2 Delphi Sydney Update 2** | **2021.02.24** | New VCL Controls, new CodeInsight Features, major compiler+IDE speed increass, Android 11, macOS 11, iOS 14 and even more fixes than were included in 10.4.1 | |
+| [[D27.SYDNEY.10.4.2.0]] | **10.4.2 Delphi Sydney Update 2** | **2021.02.24** | New VCL Controls, new CodeInsight Features, major compiler+IDE speed increass, Android 11, macOS 11, iOS 14 and even more fixes than were included in 10.4.1 | CompilerVersion: 34.0<br>IFDEF: VER340<br>Package: 270<br>.dproj: 19.2<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 21.0<br>Build Number: 27.0.40680.4203 <br>RTLVersion = 34.00 <br> RTLVersion1041=True<br>RTLVersion1042=True|
 | [[D27.SYDNEY.10.4.1.4]] | *10.4.1 Sydney Patch 4* | *2020.12.17* | December Apple Platforms Patch - Patch #3 updated and re-released for improved support for XCode 12. | |
 | [[D27.SYDNEY.10.4.1.3]] | *10.4.1 Sydney Patch 3* | *2020.11.25* | Support for XCode 12, iOS 14 and macOS 11 Big Sur (Intel): these are operating systems and tools which were not available when 10.4.1 shipped. | |
 | [[D27.SYDNEY.10.4.1.2]] | *10.4.1 Sydney Patch 2* | *2020.11.09* | Same as Patch 1, but for the Linux compiler in the Enterprise Edition | |
@@ -14,7 +14,7 @@ Related: [[Home]]
 | [[D27.SYDNEY.10.4.0.3]] | *10.4 Sydney Patch 3* | *2020.07.26* | VCL Grids fix, C++ Builder corrections | |
 | [[D27.SYDNEY.10.4.0.2]] | *10.4 Sydney Patch 2* | *2020.07.17* | Compiler, IDE and the new LSP-based Code Insight fixes | |
 | [[D27.SYDNEY.10.4.0.1]] | *10.4 Sydney Patch 1* | *2020.05.26* | Missing files from installer Patch | |
-| [[D27.SYDNEY.10.4.0.0]] | **RAD Studio 10.4 Sydney** | *2020.05.26* | - Completely reworked Code Insight with Language Server Protocol to provide robust code search capabilities, address Error Insight issues and allow for major future improvements <br> - Mobile platform changed to use traditional memory model <br> - VCL Styles High DPI support  | Compiler Version: 34.0<br>IFDEF: VER340<br>Package: 270<br>.dproj: 19.0<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 21.0<br>Build Number: 27.0.37889.9797 |
+| [[D27.SYDNEY.10.4.0.0]] | **RAD Studio 10.4 Sydney** | *2020.05.26* | - Completely reworked Code Insight with Language Server Protocol to provide robust code search capabilities, address Error Insight issues and allow for major future improvements <br> - Mobile platform changed to use traditional memory model <br> - VCL Styles High DPI support  | CompilerVersion: 34.0<br>IFDEF: VER340<br>Package: 270<br>.dproj: 19.0<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 21.0<br>Build Number: 27.0.37889.9797 |
 | [[D26.RIO.10.3.3.11]] | *10.3.3 Rio Patch 11* | *2020.02.25* | RAD Studio 10.3.3 Open Array Patch | |
 | [[D26.RIO.10.3.3.10]] | *10.3.3 Rio Patch 10* | *2020.02.25* | RAD Studio 10.3.3 Midas.dll Patch | |
 | [[D26.RIO.10.3.3.9]] | *10.3.3 Rio Patch 9* | *2020.01.17* | RAD Studio 10.3.3 iPhone XS and XR Debugging Patch | |
