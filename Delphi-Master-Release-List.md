@@ -41,5 +41,7 @@ Related: [[Home]]
 | [[D26.RIO.10.3.0.1]] | *10.3 Rio Patch 1* | *2018.12.05* | Missing files patch | |
 | [[D26.RIO.10.3.0.0]] | **10.3 Delphi Rio** | **2018.11.21** | - **iOS12 platform support added** <br> - Inline variables introduced<br> - Android z-order + native controls <br> - 3rd party tool (partially) integrated: IDE Fix Pack | |
 | ... |  | |  | |
-| [[D01.Delphi-1.1]] | **Delphi 1 Update** | **1995.08.24** | - Mainly a bug fix release | |
-| [[D01.Delphi-1]] | **Delphi 1** | ~1995.02 | - **Windows 3.1 platform support** <br> - 16-bit native code <br> - Client/Server package | |
+| [[D03.Delphi-3]] | **Delphi 3** | **1997.08.05** | - COM based Interfaces <br> - Code Insight <br> - WebBroker <br> - Component Packages <br> - MIDAS| CompilerVersion: 10.0 (not defined)<br>IFDEF: VER100<br>Package: 30<br>.dproj: n/a<br>Registry: \Software\Borland<br>Reg Subkey: Delphi<br>Reg Version: 3.0<br>Build Number: 3.0.5.53 (Delphi32.exe)|
+| [[D02.Delphi-2]] | **Delphi 2** | **1996.02.10** | - **Windows '95 32-bit platform support** <br> - AnsiString replaces ShortString as default _string_ type <br> - Visual form inheritance <br> - OLE Automation| CompilerVersion: 9.0 (not defined)<br>IFDEF: VER90<br>Package: n/a<br>.dproj: n/a<br>Registry: \Software\Borland<br>Reg Subkey: Delphi<br>Reg Version: 2.0 <br>Build Number: 1.0.0.0 (Delphi32.exe)|
+| [[D01.Delphi-1.1]] | *Delphi 1 Update* | *1995.08.24* | - Mainly a bug fix release | |
+| [[D01.Delphi-1]] | **Delphi 1** | 1995.02.14 | - **Windows 3.1 1-bit platform support** <br> - Visual 2-way tools <br> - Client/Server package | |
