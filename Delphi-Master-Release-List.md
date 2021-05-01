@@ -5,7 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[D27.SYDNEY.10.4.2.2]] | *10.4.2 General Patch 1* | **2021.04.30** | Small number of fixes including try/finally issue on non-Windows platforms |  |
+| [[D27.SYDNEY.10.4.2.2]] | *10.4.2 General Patch 1* | **2021.04.30** | Small number of fixes including Debugging of DLL with runtime packages |  |
 | [[D27.SYDNEY.10.4.2.1]] | *10.4.2 Compiler Patch 1* | **2021.04.30** | Addresses some sporadic Internal during project builds and 64-bit DLL Debugging with runtime packages | |
 | [[D27.SYDNEY.10.4.2.0]] | **10.4.2 Delphi Sydney Update 2** | **2021.02.24** | New VCL Controls, new CodeInsight Features, major compiler+IDE speed increases, Android 11, macOS 11, iOS 14 and even more fixes than were included in 10.4.1 | CompilerVersion: 34.0<br>IFDEF: VER340<br>Package: 270<br>.dproj: 19.2<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 21.0<br>RTLVersion = 34.00 <br> RTLVersion1041=True<br>RTLVersion1042=True<br>Build Number: 27.0.40680.4203|
 | [[D27.SYDNEY.10.4.1.4]] | *10.4.1 Sydney Patch 4* | *2020.12.17* | December Apple Platforms Patch - Patch #3 updated and re-released for improved support for XCode 12. | |
