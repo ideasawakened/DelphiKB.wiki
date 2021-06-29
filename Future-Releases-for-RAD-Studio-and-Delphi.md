@@ -18,6 +18,8 @@ Related: [[Delphi Master Release List]]
 
 ## Latest Roadmap
 ![10.5 Roadmap](https://github.com/ideasawakened/DelphiKB/blob/master/library/Delphi%20Roadmap/RAD%20Studio%20CY20-21%20Roadmap_20201117.png)
+![10.5 Delphi/C++ Builder](https://raw.githubusercontent.com/ideasawakened/DelphiKB/master/library/Delphi%20Roadmap/RAD2020roadmap09-7189028.png)
+![10.5 User Experience](https://raw.githubusercontent.com/ideasawakened/DelphiKB/master/library/Delphi%20Roadmap/RAD2020roadmap08-8446924.png)
 
 ## _Anticipated_ New Features 10.5
 
