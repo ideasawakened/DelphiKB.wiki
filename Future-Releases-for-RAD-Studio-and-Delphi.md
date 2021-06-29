@@ -5,6 +5,9 @@ Related: [[Delphi Master Release List]]
 
 ## Links
 
+* `2020.06.26` **Blog** by Jim McKeeth [Exploring ARM on the Desktop](https://blogs.embarcadero.com/exploring-arm-on-the-desktop/)
+  * The next major release of Delphi will include native support for the Arm based Apple M1 processor.
+
 * `2020.12.29` **Blog** By Kyle Wheeler [New Years Resolution: Learn. Teach. Repeat.](https://blogs.embarcadero.com/new-years-resolution-learn-teach-repeat)
   * 10.4.2 will provide more quality improvements, completing the LSP upgrade effort and addressing many other productivity areas.
   * 10.4.2, 10.5, and possibly 10.5.1 is anticipated to be released in 2021
