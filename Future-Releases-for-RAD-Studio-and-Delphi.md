@@ -5,6 +5,10 @@ Related: [[Delphi Master Release List]]
 
 ## Links
 
+* `2020.07.13` **Blog** by Marco Cantu [RAD Studio 11 is Coming: New Version Number Announcement and Beta Invite for Update Subscription Customers](https://blogs.embarcadero.com/rad-studio-11-is-coming-new-version-announcement-and-beta-invite-for-update-subscription-customers/)
+  * Next major release will be numbered `11` instead of `10.5`.
+  * The `Olympus Beta` program is now open to all customers with an active update subscription
+
 * `2020.06.26` **Blog** by Jim McKeeth [Exploring ARM on the Desktop](https://blogs.embarcadero.com/exploring-arm-on-the-desktop/)
   * The next major release of Delphi will include native support for the Arm based Apple M1 processor.
 
