@@ -5,11 +5,20 @@ Related: [[Delphi Master Release List]]
 
 ## Links
 
-* `2020.07.13` **Blog** by Marco Cantu [RAD Studio 11 is Coming: New Version Number Announcement and Beta Invite for Update Subscription Customers](https://blogs.embarcadero.com/rad-studio-11-is-coming-new-version-announcement-and-beta-invite-for-update-subscription-customers/)
+* `2021.07.14` **Blog** by Delphi Dabbler [Embarcadero Announce RAD Studio 11 Is Coming](https://delphidabbler.blogspot.com/2021/07/next-rad-studio-release-due-soon.html)
+  * Mostly just a link to Embarcadero's announcement post
+
+* `2021.07.14` **Blog** by Code Partners [RAD Studio goes to 11](https://code-partners.com/rad-studio-goes-to-11/)
+  * Mostly just a link to Embarcadero's announcement post
+
+* `2021.07.13` **Blog** by Marco Cantu [Delphi 11 is Coming](https://blog.marcocantu.com/blog/2021-july-delphi-11-coming.html)
+  * Mostly just a link to Embarcadero's announcement post, along with a few comments
+
+* `2021.07.13` **Blog** by Embarcadero [RAD Studio 11 is Coming: New Version Number Announcement and Beta Invite for Update Subscription Customers](https://blogs.embarcadero.com/rad-studio-11-is-coming-new-version-announcement-and-beta-invite-for-update-subscription-customers/)
   * Next major release will be numbered `11` instead of `10.5`.
   * The `Olympus Beta` program is now open to all customers with an active update subscription
 
-* `2020.06.26` **Blog** by Jim McKeeth [Exploring ARM on the Desktop](https://blogs.embarcadero.com/exploring-arm-on-the-desktop/)
+* `2021.06.26` **Blog** by Jim McKeeth [Exploring ARM on the Desktop](https://blogs.embarcadero.com/exploring-arm-on-the-desktop/)
   * The next major release of Delphi will include native support for the Arm based Apple M1 processor.
 
 * `2020.12.29` **Blog** By Kyle Wheeler [New Years Resolution: Learn. Teach. Repeat.](https://blogs.embarcadero.com/new-years-resolution-learn-teach-repeat)
