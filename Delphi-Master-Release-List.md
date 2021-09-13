@@ -5,7 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[D28.ALEXANDRIA.11.0.0.0]] | **RAD Studio 11 Alexandria** | **2021.09.09** |  |  |
+| [[D28.ALEXANDRIA.11.0.0.0]] | **RAD Studio 11 Alexandria** | **2021.09.09** |  | CompilerVersion: 35.0<br>IFDEF: VER350<br>Package: 280<br>.dproj: 19.3<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 22.0<br>RTLVersion = 35.00<br>Build Number: 28.0.42600.6491 |
 | [[D27.SYDNEY.10.4.2.3]] | *10.4.2 RTL Patch 1* | *2021.05.03* | Re-release of fix for Try/Finally fix in RSP-33117 |  |
 | [[D27.SYDNEY.10.4.2.2]] | *10.4.2 General Patch 1* | *2021.04.30* | Small number of fixes including Debugging of DLL with runtime packages <br> Note: RSP-33117 not fixed in this patch as intended |  |
 | [[D27.SYDNEY.10.4.2.1]] | *10.4.2 Compiler Patch 1* | *2021.04.30* | Addresses some sporadic Internal during project builds and 64-bit DLL Debugging with runtime packages | |
