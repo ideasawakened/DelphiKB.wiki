@@ -1,8 +1,5 @@
 Related: [[Delphi Master Release List]]
 
-## Current Status
-![RAD Studio Today](https://github.com/ideasawakened/DelphiKB/blob/master/library/Delphi%20Roadmap/RAD2020roadmap03-9107368.png)
-
 ## Links
 
 * `2020.11.17` **Blog** by Marco Cantu [RAD Studio Roadmap November 2020](https://blogs.embarcadero.com/rad-studio-roadmap-november-2020)
