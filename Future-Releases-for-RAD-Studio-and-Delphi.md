@@ -1,7 +1,10 @@
 Related: [[Delphi Master Release List]]
 
 ## Current Landscape as of RAD Studio 11 Launch Date
+
 ![Current Landscape](https://github.com/ideasawakened/DelphiKB/blob/master/library/D28.ALEXANDRIA.11.0.0.0/LaunchWebinar/3.Current%20Landscape.png)
+![What's Great in RAD Studio](https://github.com/ideasawakened/DelphiKB/blob/master/library/D28.ALEXANDRIA.11.0.0.0/LaunchWebinar/4.Whats%20Great%20In%20RAD%20Studio.png)
+
 
 ## Links
 
