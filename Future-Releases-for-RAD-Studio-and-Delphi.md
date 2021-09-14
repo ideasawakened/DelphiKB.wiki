@@ -11,24 +11,15 @@ Related: [[Delphi Master Release List]]
 ![10.5 Delphi/C++ Builder](https://raw.githubusercontent.com/ideasawakened/DelphiKB/master/library/Delphi%20Roadmap/RAD2020roadmap09-7189028.png)
 ![10.5 User Experience](https://raw.githubusercontent.com/ideasawakened/DelphiKB/master/library/Delphi%20Roadmap/RAD2020roadmap08-8446924.png)
 
-## _Anticipated_ New Features RAD Studio 11
+## _Anticipated_ New Features after release of RAD Studio 11
 
 - Delphi Language Extensions
 - Consolidation of multiple debuggers
 - Improved Delphi language support for LLDB
 - Math Performance Improvements
-- "Significant work" around high-DPI support in IDE, target of "Full" HighDPI support
-- VCL Style support in the designer
-- FireMonkey Designer improvements
-  - Fill in missing features like alignment guides
 - Multi-developer productivity
 - IDE Onboarding Experience
 - Improvements to the IDE source control integrations 
-- Command-line tools installer for Windows
-  - Intended for build-server targets (no longer need full IDE on build server)
-- C++ Visual Assist support
-- C++ new Win64 Linker
-- New target platform: macOS ARM (based on Apple Silicon CPUs)
 - Quality focus areas:
   - VCL
   - FireMonkey
