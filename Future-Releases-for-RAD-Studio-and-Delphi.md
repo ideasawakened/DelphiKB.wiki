@@ -1,5 +1,8 @@
 Related: [[Delphi Master Release List]]
 
+## Current Landscape as of RAD Studio 11 Launch Date
+![Current Landscape](https://github.com/ideasawakened/DelphiKB/blob/master/library/D28.ALEXANDRIA.11.0.0.0/LaunchWebinar/3.Current%20Landscape.png)
+
 ## Links
 
 * `2020.11.17` **Blog** by Marco Cantu [RAD Studio Roadmap November 2020](https://blogs.embarcadero.com/rad-studio-roadmap-november-2020)
