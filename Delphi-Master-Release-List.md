@@ -5,7 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[D28.ALEXANDRIA.11.0.0.1]] | *11.0 PA Server Patch for iOS* | *2021.10.25* | Addresses an issue with Apple iOS Store support |  |
+| [[D28.ALEXANDRIA.11.0.0.2]] | *11.0 PA Server Patch for iOS* | *2021.10.25* | Addresses an issue with Apple iOS Store support |  |
 | [[D28.ALEXANDRIA.11.0.0.1]] | *11.0 Patch 1* | *2021.10.25* | Key hot-fixes for the latest release |  |
 | [[D28.ALEXANDRIA.11.0.0.0]] | **RAD Studio 11 Alexandria** | **2021.09.09** | - High DPI IDE with 4k monitor support<br> - New High DPI options in VCL form designer<br> - VCL Styles previewed in the Form Designer<br> - **macOS 64-bit ARM platform added** | CompilerVersion: 35.0<br>IFDEF: VER350<br>Package: 280<br>.dproj: 19.3<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 22.0<br>RTLVersion = 35.00<br>Build Number: 28.0.42600.6491 |
 | [[D27.SYDNEY.10.4.2.3]] | *10.4.2 RTL Patch 1* | *2021.05.03* | Re-release of fix for Try/Finally fix in RSP-33117 |  |
