@@ -1,18 +1,22 @@
 Related: [[Delphi Master Release List]]
 
-## 2021 Roadmap
+# 2021 Roadmap
 _As presented at DelphiCon 2021_
 
 ![](https://raw.githubusercontent.com/ideasawakened/DelphiKB/master/library/Delphi%20Roadmap/2021.DelphiCon.RoadMapNowNext.png)
 ![](https://raw.githubusercontent.com/ideasawakened/DelphiKB/master/library/Delphi%20Roadmap/2021.DelphiCon.RoadMapLater.png)
 
-## Current Landscape as of RAD Studio 11 Launch Date
+
+
+# Current Landscape as of RAD Studio 11 Launch Date
 
 ![Current Landscape](https://github.com/ideasawakened/DelphiKB/blob/master/library/D28.ALEXANDRIA.11.0.0.0/LaunchWebinar/3.Current%20Landscape.png)
 ![What's Great in RAD Studio](https://github.com/ideasawakened/DelphiKB/blob/master/library/D28.ALEXANDRIA.11.0.0.0/LaunchWebinar/4.Whats%20Great%20In%20RAD%20Studio.png)
 ![Recent RAD Studio Features](https://github.com/ideasawakened/DelphiKB/blob/master/library/D28.ALEXANDRIA.11.0.0.0/LaunchWebinar/6.Recent%20RAD%20Studio%20Features.png)
 
-## Links
+
+
+# Links
 * `2021.11.21` **Blog** by Marco Cantu [My DelphiCon 2021 Keynote Replay](https://blog.marcocantu.com/blog/2021-november-delphicon2021-keynote-replay.html)
 * `2020.11.17` **Blog** by Marco Cantu [RAD Studio Roadmap November 2020](https://blogs.embarcadero.com/rad-studio-roadmap-november-2020)
 * `2020.11.17` **Blog** by Marco Cantu, David Millington and Sarina DuPont [RAD Studio November 2020 Roadmap PM Commentary](https://blogs.embarcadero.com/rad-studio-november-2020-roadmap-pm-commentary/)
