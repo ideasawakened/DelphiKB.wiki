@@ -5,6 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[D28.ALEXANDRIA.11.0.0.4]] | *11.0 January PAServer Patch* | *2022.01.12* | - PAServer update for iOS and macOS platforms for [RSP-36648](https://quality.embarcadero.com/browse/RSP-36648) |  |
 | [[D28.ALEXANDRIA.11.0.0.3]] | *11.0 November Patch* | *2021.11.24* | Cumulative patch including changes from Patch#1  |  |
 | [[D28.ALEXANDRIA.11.0.0.2]] | *11.0 PA Server Patch for iOS* | *2021.10.25* | Addresses an issue with Apple iOS Store support |  |
 | [[D28.ALEXANDRIA.11.0.0.1]] | *11.0 Patch 1* | *2021.10.25* | Key hot-fixes for the latest release |  |
