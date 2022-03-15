@@ -6,7 +6,6 @@ Related: [[Home]]
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[D28.ALEXANDRIA.11.1.0.0]] | **11.1 Delphi Alexandria Release 1** | **2022.03.15** | - This release is a focus on usability, performance and stability improvements along with a few new features <br> Extensive High DPI IDE quality improvements <br> - Major improvements in LSP engine speed (5-30 times faster!) | |
-
 | [[D28.ALEXANDRIA.11.0.0.4]] | *11.0 January PAServer Patch* | *2022.01.12* | - PAServer update for iOS and macOS platforms for [RSP-36648](https://quality.embarcadero.com/browse/RSP-36648) |  |
 | [[D28.ALEXANDRIA.11.0.0.3]] | *11.0 November Patch* | *2021.11.24* | - Cumulative patch including changes from Patch #1  |  |
 | [[D28.ALEXANDRIA.11.0.0.2]] | *11.0 PA Server Patch for iOS* | *2021.10.25* | - Addresses an issue with Apple iOS Store support |  |
