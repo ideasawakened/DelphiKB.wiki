@@ -5,7 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[D28.ALEXANDRIA.11.1.0.0]] | **11.1 Delphi Alexandria Release 1** | **2022.03.15** | - This release is a focus on usability, performance and stability improvements along with a few new features <br> - Extensive High DPI IDE quality improvements <br> - Major improvements in LSP engine speed (5-30 times faster!) | |
+| [[D28.ALEXANDRIA.11.1.0.0]] | **11.1 RAD Studio Alexandria Release 1** | **2022.03.15** | - This release is a focus on usability, performance and stability improvements along with a few new features <br> - Extensive High DPI IDE quality improvements <br> - Major improvements in LSP engine speed (5-30 times faster!) | |
 | [[D28.ALEXANDRIA.11.0.0.4]] | *11.0 January PAServer Patch* | *2022.01.12* | - PAServer update for iOS and macOS platforms for [RSP-36648](https://quality.embarcadero.com/browse/RSP-36648) |  |
 | [[D28.ALEXANDRIA.11.0.0.3]] | *11.0 November Patch* | *2021.11.24* | - Cumulative patch including changes from Patch #1  |  |
 | [[D28.ALEXANDRIA.11.0.0.2]] | *11.0 PA Server Patch for iOS* | *2021.10.25* | - Addresses an issue with Apple iOS Store support |  |
@@ -14,12 +14,12 @@ Related: [[Home]]
 | [[D27.SYDNEY.10.4.2.3]] | *10.4.2 RTL Patch 1* | *2021.05.03* | Re-release of fix for Try/Finally fix in RSP-33117 |  |
 | [[D27.SYDNEY.10.4.2.2]] | *10.4.2 General Patch 1* | *2021.04.30* | Small number of fixes including Debugging of DLL with runtime packages <br> Note: RSP-33117 not fixed in this patch as intended |  |
 | [[D27.SYDNEY.10.4.2.1]] | *10.4.2 Compiler Patch 1* | *2021.04.30* | Addresses some sporadic Internal during project builds and 64-bit DLL Debugging with runtime packages | |
-| [[D27.SYDNEY.10.4.2.0]] | **10.4.2 Delphi Sydney Update 2** | **2021.02.24** | New VCL Controls, new CodeInsight Features, major compiler+IDE speed increases, Android 11, macOS 11, iOS 14 and even more fixes than were included in 10.4.1 | CompilerVersion: 34.0<br>IFDEF: VER340<br>Package: 270<br>.dproj: 19.2<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 21.0<br>RTLVersion = 34.00 <br> RTLVersion1041=True<br>RTLVersion1042=True<br>Build Number: 27.0.40680.4203|
+| [[D27.SYDNEY.10.4.2.0]] | **10.4.2 RAD Studio Sydney Update 2** | **2021.02.24** | New VCL Controls, new CodeInsight Features, major compiler+IDE speed increases, Android 11, macOS 11, iOS 14 and even more fixes than were included in 10.4.1 | CompilerVersion: 34.0<br>IFDEF: VER340<br>Package: 270<br>.dproj: 19.2<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 21.0<br>RTLVersion = 34.00 <br> RTLVersion1041=True<br>RTLVersion1042=True<br>Build Number: 27.0.40680.4203|
 | [[D27.SYDNEY.10.4.1.4]] | *10.4.1 Sydney Patch 4* | *2020.12.17* | December Apple Platforms Patch - Patch #3 updated and re-released for improved support for XCode 12. | |
 | [[D27.SYDNEY.10.4.1.3]] | *10.4.1 Sydney Patch 3* | *2020.11.25* | Support for XCode 12, iOS 14 and macOS 11 Big Sur (Intel): these are operating systems and tools which were not available when 10.4.1 shipped. | |
 | [[D27.SYDNEY.10.4.1.2]] | *10.4.1 Sydney Patch 2* | *2020.11.09* | Same as Patch 1, but for the Linux compiler in the Enterprise Edition | |
 | [[D27.SYDNEY.10.4.1.1]] | *10.4.1 Sydney Patch 1* | *2020.11.09* | Code Insight performance improvements + data layout issues with specific alignments fixed | |
-| [[D27.SYDNEY.10.4.1.0]] | **10.4.1 Delphi Sydney Update 1** | **2020.09.02** | This release is mostly focused on many quality improvements along with a few new features | CompilerVersion: 34.0<br>IFDEF: VER340<br>Package: 270<br>.dproj: 19.1<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 21.0<br>RTLVersion = 34.00<br>Build Number: 27.0.38860.1461|
+| [[D27.SYDNEY.10.4.1.0]] | **10.4.1 RAD Studio Sydney Update 1** | **2020.09.02** | This release is mostly focused on many quality improvements along with a few new features | CompilerVersion: 34.0<br>IFDEF: VER340<br>Package: 270<br>.dproj: 19.1<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 21.0<br>RTLVersion = 34.00<br>Build Number: 27.0.38860.1461|
 | [[D27.SYDNEY.10.4.0.3]] | *10.4 Sydney Patch 3* | *2020.07.26* | VCL Grids fix, C++ Builder corrections | |
 | [[D27.SYDNEY.10.4.0.2]] | *10.4 Sydney Patch 2* | *2020.07.17* | Compiler, IDE and the new LSP-based Code Insight fixes | |
 | [[D27.SYDNEY.10.4.0.1]] | *10.4 Sydney Patch 1* | *2020.05.26* | Missing files from installer Patch | |
@@ -35,20 +35,20 @@ Related: [[Home]]
 | [[D26.RIO.10.3.3.3]] | *10.3.3 Rio Patch 3* | *2019.12.06* | localization patch (DE/FR) | |
 | [[D26.RIO.10.3.3.2]] | *10.3.3 Rio Patch 2* | *2019.12.05* | iOS Linking Patch | |
 | [[D26.RIO.10.3.3.1]] | *10.3.3 Rio Patch 1* | *2019.11.21* | iOS 13 Dark Theme Patch | |
-| [[D26.RIO.10.3.3.0]] | **10.3.3 Delphi Rio Update 3** | **2019.11.21** |  - **Android 64-bit platform support added** <br> - **iOS 13 & macOS Catalina platform Support added** <br> - RAD Server Deployment with Docker | |
+| [[D26.RIO.10.3.3.0]] | **10.3.3 RAD Studio Rio Update 3** | **2019.11.21** |  - **Android 64-bit platform support added** <br> - **iOS 13 & macOS Catalina platform Support added** <br> - RAD Server Deployment with Docker | |
 | [[D26.RIO.10.3.2.6]] | New Enterprise Connectors Bundle | 2019.10.23 | CData Enterprise Connectors subscription license now included with Enterprise and Architect licenses | |
 | [[D26.RIO.10.3.2.5]] | *10.3.2 Rio Patch 5* | *2019.09.25* | Win32 debugging fix | |
 | [[D26.RIO.10.3.2.4]] | *10.3.2 Rio Patch 4* | *2019.08.13* | Building changed files fix | |
 | [[D26.RIO.10.3.2.3]] | *10.3.2 Rio Patch 3* | *2019.08.13* | Toolchain/debugger fixes | |
 | [[D26.RIO.10.3.2.2]] | *10.3.2 Rio Patch 2* | *2019.08.09* | macOS debugging fix | |
 | [[D26.RIO.10.3.2.1]] | *10.3.2 Rio Patch 1* | *2019.08.08* | Runtime packages compatiblity fix | |
-| [[D26.RIO.10.3.2.0]] | **10.3.2 Delphi Rio Update 2** | **2019.07.18** | - **macOS 64-bit platform support added** <br> - Major IDE Optimizations <br> - Android FireBase Push Notification support | |
+| [[D26.RIO.10.3.2.0]] | **10.3.2 RAD Studio Rio Update 2** | **2019.07.18** | - **macOS 64-bit platform support added** <br> - Major IDE Optimizations <br> - Android FireBase Push Notification support | |
 | [[D26.RIO.10.3.1.1]] | New FMXLinux Bundle | 2019.06.25 | - **Linux client platform support added** via 3rd party tool <br> - Included with Enterprise+Architect license | |
 | [[D26.RIO.10.3.1.0]] | **10.3.1 Delphi Rio Update 1** | **2019.02.14** | - OS12, iPhoneX expanded support <br> - 3rd party tools integrated: Bookmarks + Navigator | |
 | [[D26.RIO.10.3.0.3]] | *10.3 Rio Patch 3* | *2018.12.14* | RAD Server database migration fix | |
 | [[D26.RIO.10.3.0.2]] | *10.3 Rio Patch 2* | *2018.12.14* | IDE and UWP app+Android NDK config fixes | |
 | [[D26.RIO.10.3.0.1]] | *10.3 Rio Patch 1* | *2018.12.05* | Missing files patch | |
-| [[D26.RIO.10.3.0.0]] | **10.3 Delphi Rio** | **2018.11.21** | - **iOS12 platform support added** <br> - Inline variables introduced<br> - Android z-order + native controls <br> - 3rd party tool (partially) integrated: IDE Fix Pack | |
+| [[D26.RIO.10.3.0.0]] | **10.3 RAD Studio Rio** | **2018.11.21** | - **iOS12 platform support added** <br> - Inline variables introduced<br> - Android z-order + native controls <br> - 3rd party tool (partially) integrated: IDE Fix Pack | |
 | D25.TOKYO.10.2.0.0 | **Delphi 10.2 Tokyo** | **2017.03** | <br> -**64-bit Linux support for Delphi**<br> -FireDAC provides Linux support for all Linux-capable DBMS<br> -MariaDB support (v5.5)<br> -MySQL support for v5.7<br> -Firebird support for Direct I/O<br> -QuickEdits for FMX<br> -New VCL Controls for Windows 10<br> -Updated IDE Look & Feel (Dark Theme)<br> -RAD Server Deployment License Included
 | |
 | D24.BERLIN.10.1.0.0 | **Delphi 10.1 Berlin** | **2016.04** | <br> -**Android 6.0 Support**<br> -Windows Desktop Bridge Support<br> -Address Book for iOS and Android<br> -New ListView Item Designer<br> -New CalendarView control<br> -QuickEdits for VCL<br> -High DPI Support on Windows<br> -Hint Property Changes<br> -EMS Apache Server Support<br> -GetIt based Web installer
