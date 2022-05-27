@@ -5,7 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[D28.ALEXANDRIA.11.1.0.2]] | *11.1 Patch 2* | *2022.05.27* | - Fixes Win32 debugging freezes due to wait chain analysis |  |
+| [[D28.ALEXANDRIA.11.1.0.2]] | *11.1 Patch 2* | *2022.05.27* | - Fixes Win32 debugging freezes due to wait chain analysis (only on Windows 11) |  |
 | [[D28.ALEXANDRIA.11.1.0.1]] | *11.1 Patch 1* | *2022.04.27* | - Fixes debugging on iOS <br> - PAServer updated for macOS <br> - 11 Quality Portal issues addressed  |  |
 | [[D28.ALEXANDRIA.11.1.0.0]] | **11.1 RAD Studio Alexandria Release 1** | **2022.03.15** | - This release is a focus on usability, performance and stability improvements along with a few new features <br> - Extensive High DPI IDE quality improvements <br> - Major improvements in LSP engine speed (5-30 times faster!) | **RTLVersion111** = True<br>CompilerVersion: 35.0<br>IFDEF: VER350<br>Package: 280<br>.dproj: 19.4<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 22.0<br>RTLVersion = 35.00<br>Build Number: 28.0.44500.8973|
 | [[D28.ALEXANDRIA.11.0.0.4]] | *11.0 January PAServer Patch* | *2022.01.12* | - PAServer update for iOS and macOS platforms for [RSP-36648](https://quality.embarcadero.com/browse/RSP-36648) |  |
