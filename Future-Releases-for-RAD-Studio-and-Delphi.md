@@ -17,6 +17,8 @@ _As presented at DelphiCon 2021_
 
 
 # Links
+* `2022.08.11` **Blog** by Marco Cantu [Delphi iOS Simulator Support in the Coming Version of RAD Studio](https://blogs.embarcadero.com/delphi-ios-simulator-support-in-the-coming-version-of-rad-studio/)
+
 * `2021.11.21` **Blog** by Marco Cantu [My DelphiCon 2021 Keynote Replay](https://blog.marcocantu.com/blog/2021-november-delphicon2021-keynote-replay.html)
 * `2020.11.17` **Blog** by Marco Cantu [RAD Studio Roadmap November 2020](https://blogs.embarcadero.com/rad-studio-roadmap-november-2020)
 * `2020.11.17` **Blog** by Marco Cantu, David Millington and Sarina DuPont [RAD Studio November 2020 Roadmap PM Commentary](https://blogs.embarcadero.com/rad-studio-november-2020-roadmap-pm-commentary/)
@@ -38,6 +40,7 @@ _As presented at DelphiCon 2021_
   - Delphi Compiler
   - Data Connectivity
   - RAD Server
+- iOS Simulator support added back (ARM 64-bit)
 
 ![Future Research Areas](https://github.com/ideasawakened/DelphiKB/blob/master/library/Delphi%20Roadmap/RAD2020roadmap10-9884609.png)
 
