@@ -1,4 +1,16 @@
 Related: [[Delphi Master Release List]]
+# 2022 Update
+As stated in the 11.2 Release Webinar, Embarcadero does not have any current plans to publish a new roadmap.  This page will continue to be updated with any known info about future releases.
+
+![](https://raw.githubusercontent.com/ideasawakened/DelphiKB/master/library/Delphi%20Roadmap/11.2Webinar-NoCurrentPlanstToPublishRoadmap.png)
+
+See their [Premium Update Subscription Support](https://www.embarcadero.com/support) options available for roadmap access.  Current Premium Support benefits include:
+- All of the Standard Support benefits, but with additional addon products and advanced beta access
+- Higher priority and extended technical support
+- Exclusive technical deep-dive webinars by top experts
+- Regular online meetings with the product team and **individual company roadmap sessions**
+- Free time-limited access to TestRail Enterprise
+
 
 # 2021 Roadmap
 _As presented at DelphiCon 2021_
