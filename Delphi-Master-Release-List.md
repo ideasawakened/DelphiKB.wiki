@@ -5,7 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[D28.ALEXANDRIA.11.2.0.0]] | **RAD Studio 11 Alexandria Release 2** | *2022.09.07* | |
+| [[D28.ALEXANDRIA.11.2.0.0]] | **RAD Studio 11 Alexandria Release 2** | *2022.09.07* | - Delphi iOS Simulator macOS ARM-64 <br> - Android API Level 32 <br> - LLDB debugger used for Linux <br> - Markdown support in IDE |
 | [[D28.ALEXANDRIA.11.0.0.4]] | *11.0 January PAServer Patch* | *2022.01.12* | - PAServer update for iOS and macOS platforms for [RSP-36648](https://quality.embarcadero.com/browse/RSP-36648) |  |
 | [[D28.ALEXANDRIA.11.1.0.2]] | *11.1 Patch 2*<br>Win32 Debugging Patch | *2022.05.27* | - Fixes Win32 debugging freezes due to wait chain analysis (only on Windows 11) |  |
 | [[D28.ALEXANDRIA.11.1.0.1]] | *11.1 Patch 1* | *2022.04.27* | - Fixes debugging on iOS <br> - PAServer updated for macOS <br> - 11 Quality Portal issues addressed  |  |
