@@ -1,4 +1,12 @@
 Related: [[Delphi Master Release List]]
+# 2023 Update
+As provided in the DelphiCon 2023, future updates include:
+- New VCL modernization features (MDI revamp)
+- Extensive Skia library support within FireMonkey and VCL
+
+![delphicon2023](https://user-images.githubusercontent.com/3165264/218848624-8395b9e4-e359-46df-be5a-bc6f73ab4cdf.png)
+
+
 # 2022 Update
 As stated in the 11.2 Release Webinar, Embarcadero does not have any current plans to publish a new roadmap.  This page will continue to be updated with any known info about future releases.
 
