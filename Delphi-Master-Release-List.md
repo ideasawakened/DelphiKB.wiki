@@ -5,6 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[D28.ALEXANDRIA.11.3.0.1]] | *11.3 Patch 1* | *2023.04.11* | - Corrects content type parsing issue with REST requests and skipping some database event <br> - 9 Quality Portal issues addressed plus a few internal issues  |  |
 | [[D28.ALEXANDRIA.11.3.0.0]] | **RAD Studio 11 Alexandria Release 3** | *2023.02.27* | - Quality improvements <br> - New macOS notarization process <br>  - New TBiometricAuth for FMX|  |
 | [[D28.ALEXANDRIA.11.2.0.1]] | *11.2 Patch 1* | *2022.10.04* | - Corrects a few critical issues with the new iOS Simulator <br> - 6 Quality Portal issues addressed  |  |
 | [[D28.ALEXANDRIA.11.2.0.0]] | **RAD Studio 11 Alexandria Release 2** | *2022.09.07* | - Delphi iOS Simulator macOS ARM-64 <br> - Android API Level 32 <br> - LLDB debugger used for Linux <br> - Markdown support in IDE | **RTLVersion112** = True<br>CompilerVersion: 35.0<br>IFDEF: VER350<br>Package: 280<br>.dproj: 19.5<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 22.0<br>RTLVersion = 35.00<br>Build Number: 28.0.46141.0937 |
