@@ -1,4 +1,13 @@
 Related: [[Delphi Master Release List]]
+# May 2023 Update
+
+* `2023.05.24` **Blog Post** by Marco Cantu [Just Announced: Skia and MDI updates in Future Delphi](https://blog.marcocantu.com/blog/2023-may-announced-skia-mdi.html)
+
+* `2023.05.24` **Blog Post** by Marco Cantu [What’s Coming in Delphi and C++Builder Libraries](https://blogs.embarcadero.com/whats-coming-in-delphi-and-cbuilder-libraries/)
+- Deep and out-of-the-box integration of Skia and Skia4Delphi, making it part of the product
+- Most plaform related issues with MDI forms will be corrected
+- New option for hosting MDI forms (or any form in general) in a tab based UI
+
 # 2023 Update
 As provided in the DelphiCon 2023, future updates include:
 - New VCL modernization features (MDI revamp)
