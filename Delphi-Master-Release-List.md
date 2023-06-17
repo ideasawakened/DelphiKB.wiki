@@ -55,7 +55,7 @@ Related: [[Home]]
 | [[D26.RIO.10.3.0.2]] | *10.3 Rio Patch 2* | *2018.12.14* | IDE and UWP app+Android NDK config fixes | |
 | [[D26.RIO.10.3.0.1]] | *10.3 Rio Patch 1* | *2018.12.05* | Missing files patch | |
 | [[D26.RIO.10.3.0.0]] | **10.3 RAD Studio Rio** | **2018.11.21** | - **iOS12 platform support added** <br> - Inline variables introduced<br> - Android z-order + native controls <br> - 3rd party tool (partially) integrated: IDE Fix Pack | |
-| D25.TOKYO.10.2.0.0 | **Delphi 10.2 Tokyo** | **2017.03.22** | <br> -**64-bit Linux support for Delphi**<br> -FireDAC provides Linux support for all Linux-capable DBMS<br> -MariaDB support (v5.5)<br> -MySQL support for v5.7<br> -Firebird support for Direct I/O<br> -QuickEdits for FMX<br> -New VCL Controls for Windows 10<br> -Updated IDE Look & Feel (Dark Theme)<br> -RAD Server Deployment License Included
+| D25.TOKYO.10.2.0.0 | **Delphi 10.2 Tokyo** | **2017.03.22** | <br> -**64-bit Linux support for Delphi**<br> -FireDAC provides Linux support for all Linux-capable DBMS<br> -MariaDB support (v5.5)<br> -MySQL support for v5.7<br> -Firebird support for Direct I/O<br> -QuickEdits for FMX<br> -New VCL Controls for Windows 10<br> -Updated IDE Look & Feel (Dark Theme)<br> -RAD Server Deployment License Included <br> - Community Edition released using 10.2.3
 | |
 | D24.BERLIN.10.1.0.0 | **Delphi 10.1 Berlin** | **2016.04.12** | <br> -**Android 6.0 Support**<br> -Windows Desktop Bridge Support<br> -Address Book for iOS and Android<br> -New ListView Item Designer<br> -New CalendarView control<br> -QuickEdits for VCL<br> -High DPI Support on Windows<br> -Hint Property Changes<br> -EMS Apache Server Support<br> -GetIt based Web installer
 | |
