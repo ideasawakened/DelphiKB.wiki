@@ -1,6 +1,8 @@
 Related: [[Delphi Master Release List]]
 # May 2023 Update
 
+* `2023.09.26` **Blog Post** by Dalija Prasnikar [Coming in Delphi 12: Disabled Floating-Point Exceptions](https://dalijap.blogspot.com/2023/09/coming-in-delphi-12-disabled-floating.html)
+
 * `2023.05.24` **Blog Post** by Marco Cantu [Just Announced: Skia and MDI updates in Future Delphi](https://blog.marcocantu.com/blog/2023-may-announced-skia-mdi.html)
 
 * `2023.05.24` **Blog Post** by Marco Cantu [What’s Coming in Delphi and C++Builder Libraries](https://blogs.embarcadero.com/whats-coming-in-delphi-and-cbuilder-libraries/)
