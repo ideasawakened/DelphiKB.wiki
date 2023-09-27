@@ -1,9 +1,13 @@
 Related: [[Delphi Master Release List]]
 
-* Note: Delphi 12 Beta is in process and some have started to blog about it. (Permission from Embarcadero granted to MVPs)
+# Delphi 12 
+* Note: The Delphi 12 Beta is in process and some have started to blog about it. (Permission from Embarcadero granted to MVPs)
 
+* `2023.09.26` **Blog Post** by Dave Nottage / Delphi Worlds [Yukon Is Coming!](https://delphiworlds.com/2023/09/yukon-is-coming/)
 * `2023.09.26` **Blog Post** by Dalija Prasnikar [Coming in Delphi 12: Disabled Floating-Point Exceptions](https://dalijap.blogspot.com/2023/09/coming-in-delphi-12-disabled-floating.html)
 * `2023.09.26` **Blog Post** by Vinicius Sanchez [RAD Studio 12: Yukon (Beta)](https://vinicius-sanchez.medium.com/rad-studio-12-yukon-beta-e578eb5b7f64)
+* `2023.09.25` **Blog Post** by William Meyer [Delphi 12 in Our Future!](https://wmeyer.tech/2023/09/25/delphi-12-beta-news/)
+* `2023.09.25` **Blog Post** by David Cornelius [Delphi 12 is Coming!](https://corneliusconcepts.tech/delphi-12-coming)
 * `2023.09.18` **Blog Post** by Marco Cantu [(Yukon Beta Blog) Delphi Language: Modernizing String Literals](https://blogs.embarcadero.com/yukon-beta-blog-delphi-language-modernizing-string-literals/)
 
 # May 2023 Update
