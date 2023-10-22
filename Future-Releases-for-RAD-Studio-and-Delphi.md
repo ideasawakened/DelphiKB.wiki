@@ -18,6 +18,7 @@ Related: [[Delphi Master Release List]]
 ![image](https://github.com/ideasawakened/DelphiKB/assets/3165264/e853e2ba-63e6-4766-beae-f3454831e4fb)
 
 * `2023.10.09` **Blog Post** by Francois Piette [DELPHI 12 almost here, ICS already support it](https://francois-piette.blogspot.com/2023/10/delphi-12-almost-here-ics-already.html)
+* `2023.10.04` **Blog Post** by Uwe Raabe [TZipFile Improvements in Delphi 12](https://www.uweraabe.de/Blog/2023/10/04/tzipfile-improvements-in-delphi-12/)
 * `2023.09.26` **Blog Post** by Dave Nottage / Delphi Worlds [Yukon Is Coming!](https://delphiworlds.com/2023/09/yukon-is-coming/)
   * Includes a detailed list of improvements
 * `2023.09.26` **Blog Post** by Dalija Prasnikar [Coming in Delphi 12: Disabled Floating-Point Exceptions](https://dalijap.blogspot.com/2023/09/coming-in-delphi-12-disabled-floating.html)
