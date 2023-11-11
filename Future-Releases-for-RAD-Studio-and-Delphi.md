@@ -1,33 +1,6 @@
 Related: [[Delphi Master Release List]]
 
-# Delphi 12 
-* Note: The Delphi 12 Beta is in process and some have started to blog about it. (Permission from Embarcadero granted to MVPs)
-* `2023.10.21` **Blog Post** by Delphi Dabbler [Multi-line String Literals Planned For Delphi 12 Yukon](https://delphidabbler.blogspot.com/2023/10/delphi-gets-multi-line-string-con.html)
-* `2023.10.21` **Blog Post** by Delphi Dabbler [New String Property Editor Planned For RAD Studio 12 Yukon](https://delphidabbler.blogspot.com/2023/10/new-string-property-editor-planned-for.html)
-  * Multi-line editor on string properties
-
-![image](https://github.com/ideasawakened/DelphiKB/assets/3165264/30bd2b7f-c2c6-41e9-888b-021866a0fe48)
-* `2023.10.18` **Blog Post** by Marco Cantu [NativeInt as a Weak Alias](https://blog.marcocantu.com/blog/2023-october-nativeint-weak-alias.html)
-  * NativeInt becomes a “weak alias”, which means you cannot use it anymore or a separate type
-* `2023.10.18` **Blog Post** by NAF Delphi Blog  [Improvements in the Delphi 12 Yukon Beta](https://nafdb.blogspot.com/2023/10/improvements-in-delphi-12-yukon-beta.html)
-  * All installation information is one screen
-  * New "Find in Files" dialog with Exclude named sub-directories option
-  * Instant Code Insight option
-![image](https://github.com/ideasawakened/DelphiKB/assets/3165264/fef6d191-baa8-4e2c-bb5b-b64897cfc3de)
-![image](https://github.com/ideasawakened/DelphiKB/assets/3165264/04a711f9-b2d0-45bf-a91a-7543fe02f208)
-![image](https://github.com/ideasawakened/DelphiKB/assets/3165264/e853e2ba-63e6-4766-beae-f3454831e4fb)
-
-* `2023.10.09` **Blog Post** by Francois Piette [DELPHI 12 almost here, ICS already support it](https://francois-piette.blogspot.com/2023/10/delphi-12-almost-here-ics-already.html)
-* `2023.10.04` **Blog Post** by Uwe Raabe [TZipFile Improvements in Delphi 12](https://www.uweraabe.de/Blog/2023/10/04/tzipfile-improvements-in-delphi-12/)
-* `2023.09.26` **Blog Post** by Dave Nottage / Delphi Worlds [Yukon Is Coming!](https://delphiworlds.com/2023/09/yukon-is-coming/)
-  * Includes a detailed list of improvements
-* `2023.09.26` **Blog Post** by Dalija Prasnikar [Coming in Delphi 12: Disabled Floating-Point Exceptions](https://dalijap.blogspot.com/2023/09/coming-in-delphi-12-disabled-floating.html)
-* `2023.09.26` **Blog Post** by Vinicius Sanchez [RAD Studio 12: Yukon (Beta)](https://vinicius-sanchez.medium.com/rad-studio-12-yukon-beta-e578eb5b7f64)
-
-![image](https://github.com/ideasawakened/DelphiKB/assets/3165264/5ced3dd9-6d9b-401a-8883-d6b4f26b2c2a)
-* `2023.09.25` **Blog Post** by William Meyer [Delphi 12 in Our Future!](https://wmeyer.tech/2023/09/25/delphi-12-beta-news/)
-* `2023.09.25` **Blog Post** by David Cornelius [Delphi 12 is Coming!](https://corneliusconcepts.tech/delphi-12-coming)
-* `2023.09.18` **Blog Post** by Marco Cantu [(Yukon Beta Blog) Delphi Language: Modernizing String Literals](https://blogs.embarcadero.com/yukon-beta-blog-delphi-language-modernizing-string-literals/)
+RAD Studio 12 pre-release links have been moved to the [RAD Studio 12 release page](https://github.com/ideasawakened/DelphiKB/wiki/D29.ATHENS.12.0.0.0)
 
 # May 2023 Update
 
