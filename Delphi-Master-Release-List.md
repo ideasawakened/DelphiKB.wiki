@@ -5,6 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[D29.ATHENS.12.0.0.0]] |**RAD Studio 12 Athens**| *2023.11.07* | - Official support for IOS 17, Android 14, macOS Sonoma (Plus Ubuntu 22 LTS, Windows Server 2022, Windows 11 provisioning)<br> - Multiline string literals<br>- Skia integration <br>- Mobile biometric auth |  |
 | [[D28.ALEXANDRIA.11.3.0.1]] | *11.3 Patch 1* | *2023.04.11* | - Corrects content type parsing issue with REST requests and skipping some database event <br> - 9 Quality Portal issues addressed plus a few internal issues <br>- Community Edition updated to 11.3.0.1 (28.0.48361.3236)  |  |
 | [[D28.ALEXANDRIA.11.3.0.0]] | **RAD Studio 11 Alexandria Release 3** | *2023.02.27* | - Quality improvements <br> - New macOS notarization process <br>  - New TBiometricAuth for FMX|  |
 | [[D28.ALEXANDRIA.11.2.0.1]] | *11.2 Patch 1* | *2022.10.04* | - Corrects a few critical issues with the new iOS Simulator <br> - 6 Quality Portal issues addressed  |  |
