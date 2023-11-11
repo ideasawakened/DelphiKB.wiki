@@ -1,6 +1,6 @@
 Related: [[Delphi Master Release List]]
 
-Notes from Delphi 12 webinar
+Notes from Delphi 12 webinar from November 2023
 - Visual Assist for Delphi?  No plans to share at this point.
 - CDATA no longer offers FireDAC integration - use ODBC or WebServices access
 - No update on the Community Edition
