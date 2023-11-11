@@ -3,6 +3,7 @@ Related: [[Delphi Master Release List]]
 Notes from Delphi 12 webinar
 - Visual Assist for Delphi?  No plans to share at this point.
 - CDATA no longer offers FireDAC integration - use ODBC or WebServices access
+- No update on the Community Edition
 
 
 RAD Studio 12 pre-release links have been moved to the [RAD Studio 12 release page](https://github.com/ideasawakened/DelphiKB/wiki/D29.ATHENS.12.0.0.0)
