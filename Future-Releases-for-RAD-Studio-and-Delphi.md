@@ -1,5 +1,10 @@
 Related: [[Delphi Master Release List]]
 
+`2024.01.09` 
+Progress being made on Hotfix for 12.  Note from Bruneau Babet on [RSP-43274](https://quality.embarcadero.com/browse/RSP-43274)
+- This report is resolved, verified and closed internally.
+- And yes, currently it's planned to be in the upcoming hotfix.
+
 Notes from Delphi 12 webinar from November 2023
 - Visual Assist for Delphi?  No plans to share at this point.
 - CDATA no longer offers FireDAC integration - use ODBC or WebServices access
