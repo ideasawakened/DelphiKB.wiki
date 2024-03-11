@@ -1,9 +1,13 @@
 Related: [[Delphi Master Release List]]
 
-`2024.01.09` 
-Progress being made on Hotfix for 12.  Note from Bruneau Babet on [RSP-43274](https://quality.embarcadero.com/browse/RSP-43274)
-- This report is resolved, verified and closed internally.
-- And yes, currently it's planned to be in the upcoming hotfix.
+`2024.03.11` See "What's coming in RAD Studio 12.1 Athens" webinar on Apr 4, 2024.
+  - [https://register.gotowebinar.com/register/7500503724520706906](https://register.gotowebinar.com/register/7500503724520706906)
+
+The 12.1 edition of RAD Studio comes hot on the heels of the feature-rich RAD Studio 12 Athens release. It will include the new C++Builder Win64 compiler and toolchain, along with significant enhancements to the IDE, an improved Delphi Android toolchain, and extensive quality improvements. 
+
+Join Product Managers Marco Cantu, David Millington, and Nuno Castro, General Manager Kyle Wheeler, Developer Advocate Ian Barker, and Pre-Sales Manager Stephen Ball to see what’s coming in the RAD Studio 12.1 Athens release for Delphi and C++Builder developers. 
+
+---
 
 Notes from Delphi 12 webinar from November 2023
 - Visual Assist for Delphi?  No plans to share at this point.
