@@ -5,6 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[D29.ATHENS.12.1.0.0]] | **RAD Studio 12 Athens Release 1** | *2024.04.04* | - Split Editor Views <br>- Android API Level 34 Support <br>- Quality Improvements  | |
 | [[D29.ATHENS.12.0.0.2]] |*12 Inline Release*| *2024.02.09* | - New installer for 12.0 which includes Patch 1  | -Build Number: 29.0.51511.6924  |
 | [[D29.ATHENS.12.0.0.1]] |*12.0 Patch 1*| *2024.02.07* | - Multiple regressions corrected in the 12.0 release <br>- In the near future, this will be merged into 12.0 for a `inline release` (replacement 12.0 installer)  |  |
 | [[D29.ATHENS.12.0.0.0]] |**RAD Studio 12 Athens**| *2023.11.07* | - Official support for IOS 17, Android 14, macOS Sonoma (Plus Ubuntu 22 LTS, Windows Server 2022, Windows 11 provisioning)<br> - Multiline string literals<br>- Skia integration <br>- Mobile biometric auth | CompilerVersion: 36.0<br>IFDEF: VER360<br>Package: 290<br>.dproj: 20.1<br>Registry: \Software\Embarcadero<br>Reg Subkey: BDS<br>Reg Version: 23.0<br>RTLVersion = 36.00<br>Build Number: 29.0.50491.5718  |
