@@ -16,6 +16,10 @@
 ### Unit Scope Names
 - Can generate a massive amount of file lookup work - always use fully scoped unit name references
 - See [RSP-18130](https://quality.embarcadero.com/browse/RSP-18130)
+- [Snapshot RSP-18130.pdf](https://github.com/user-attachments/files/17021453/RSP-18130.pdf)
+- [RSP-18130.DCU-Lookup.zip](https://github.com/user-attachments/files/17021456/RSP-18130.DCU-Lookup.zip)
+
+
 
 ### Circular Unit References
 - One of the most critical issues
