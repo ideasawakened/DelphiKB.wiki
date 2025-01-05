@@ -5,6 +5,8 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[D29.ATHENS.12.2.0.2]] |*12.2 Patch 2*| *2024.11.11* | - Adds missing MacOS RTL Source|  |
+| [[D29.ATHENS.12.2.0.1]] |*12.2 Patch 1*| *2024.10.17* | - Inline installer to fix binary compatibility issues of 12.2|  |
 | [[D29.ATHENS.12.2.0.0]] | **RAD Studio 12 Athens Release 2** | *2024.09.12* | - Smart CodeInsight with AI integrations <br>-WebStencils web scripting <br>- Focus Mode <br>- Quality Improvements  | |
 | [[D29.ATHENS.12.1.0.1]] |*12.1 Patch 1*| *2024.04.17* | - Multiple regressions corrected in the 12.1 release|  |
 | [[D29.ATHENS.12.1.0.0]] | **RAD Studio 12 Athens Release 1** | *2024.04.04* | - Split Editor Views <br>- Android API Level 34 Support <br>- Quality Improvements  | |
