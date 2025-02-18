@@ -1,5 +1,7 @@
 Related: [[Delphi Master Release List]]
 
+`2024.12.31` **Blog Post** by Sarina DuPont [2024 Embarcadero Product Releases Roundup & Industry Trends](https://blogs.embarcadero.com/2024-embarcadero-product-releases-roundup-industry-trends/)
+  - 12.3 up next
 `2024.07.29` **Blog Post** by Marco Cantu [Delphi 12 And C++Builder 12 Community Editions Released!](https://blogs.embarcadero.com/delphi-12-and-cbuilder-12-community-editions-released/)
 
 `2024.03.11` See "What's coming in RAD Studio 12.1 Athens" webinar on Apr 4, 2024.
