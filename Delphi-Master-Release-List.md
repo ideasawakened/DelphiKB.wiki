@@ -6,7 +6,7 @@ Related: [[Home]]
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[D30.TBD.13.0.0.0]] | *Next Major Version* | *Not Yet Announced* | - RAD Studio 13.0 will be the next major release coming sometime in 2025 |  |
-| [[D29.ATHENS.12.3.0.0]] |**RAD Studio 12 Athens Release 3**| *Not Yet Announced* | - Third major update to 12.2 Athens likely coming in the first quarter of 2025<br>- Maintains binary compatibility with 12.2<br>- Includes long-anticipated completely new secret preview version of your favorite IDE |  |
+| [[D29.ATHENS.12.3.0.0]] |**RAD Studio 12 Athens Release 3**| *2025.03.13* | - Third major update to 12.2 Athens likely coming in the first quarter of 2025<br>- Maintains binary compatibility with 12.2<br>- Includes long-anticipated completely new 64-bit preview version of your favorite IDE |  |
 | [[D29.ATHENS.12.2.0.2]] |*12.2 Patch 2*| *2024.11.11* | - Adds missing MacOS RTL Source|  |
 | [[D29.ATHENS.12.2.0.1]] |*12.2 Patch 1*| *2024.10.17* | - Inline installer to fix binary compatibility issues of 12.2|  |
 | [[D29.ATHENS.12.2.0.0]] | **RAD Studio 12 Athens Release 2** | *2024.09.12* | - Smart CodeInsight with AI integrations <br>-WebStencils web scripting <br>- Focus Mode <br>- Quality Improvements  | |
