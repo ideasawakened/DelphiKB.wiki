@@ -1,10 +1,12 @@
 Related: [[Delphi Master Release List]]
 
 ### LSP Architecture Changes In The Works 
-`2025.03.20` **Public Statement** Ticket Comment from Marco Cantu [RSS-1887 Codeinsight and CodeCompletion still useless in 12.2](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1887)
+- `2025.03.20` **Public Statement** Ticket Comment from Marco Cantu [RSS-1887 Codeinsight and CodeCompletion still useless in 12.2](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1887)
 
 > “It is time for you lot to get out your comfort zones“ we do it, don’t worry. We are in touch with many customers, have been getting code for specific examples (including large customers projects) and have been spending significant resources addressing specific use cases scenarios at the DelphiLSP engine level and at the compiler level. We were able to fix specific cases, but their impact on the customers at large has been minimal. We are now back to the drawing board and making design changes to the architecture, because handling specific scenarios is not working. We are aware of the situation and prioritizing work in this direction. We are having numerous direct calls with customers, but open to more conversations. Drop us an email and we can arrange an online meeting.
 
+- `2025.03.13` **Public Statement** made during the 12v3 launch webinar by *Nuno Castro* (a Product Manager at Embarcadero) 
+> To finish with I would like to say that Delphi LSP quality is not yet where we wanted it to be especially for customers with large code bases but on the next release we will tackle this problem from a different angle and we will try a new architecture to solve some of the issues that our customers with large code bases are facing and we hope that it will bring better stability and quality overall
 ---
 
 `2024.12.31` **Blog Post** by Sarina DuPont [2024 Embarcadero Product Releases Roundup & Industry Trends](https://blogs.embarcadero.com/2024-embarcadero-product-releases-roundup-industry-trends/)
