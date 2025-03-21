@@ -1,19 +1,16 @@
 Related: [[Delphi Master Release List]]
 
-`2025.03.13` **Webinar** register link [See What’s Coming in RAD Studio 12.3 Athens](https://register.gotowebinar.com/register/5710587862509447008?source=DarianMiller)
+### LSP Architecture Changes In The Works 
+`2025.03.20` **Public Statement** Ticket Comment from Marco Cantu [RSS-1887 Codeinsight and CodeCompletion still useless in 12.2](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1887)
+
+> “It is time for you lot to get out your comfort zones“ we do it, don’t worry. We are in touch with many customers, have been getting code for specific examples (including large customers projects) and have been spending significant resources addressing specific use cases scenarios at the DelphiLSP engine level and at the compiler level. We were able to fix specific cases, but their impact on the customers at large has been minimal. We are now back to the drawing board and making design changes to the architecture, because handling specific scenarios is not working. We are aware of the situation and prioritizing work in this direction. We are having numerous direct calls with customers, but open to more conversations. Drop us an email and we can arrange an online meeting.
+
+---
 
 `2024.12.31` **Blog Post** by Sarina DuPont [2024 Embarcadero Product Releases Roundup & Industry Trends](https://blogs.embarcadero.com/2024-embarcadero-product-releases-roundup-industry-trends/)
   - 12.3 is up next
 
 `2024.07.29` **Blog Post** by Marco Cantu [Delphi 12 And C++Builder 12 Community Editions Released!](https://blogs.embarcadero.com/delphi-12-and-cbuilder-12-community-editions-released/)
-
-`2024.03.11` See "What's coming in RAD Studio 12.1 Athens" webinar on Apr 4, 2024.
-  - [https://register.gotowebinar.com/register/7500503724520706906](https://register.gotowebinar.com/register/7500503724520706906)
-
-The 12.1 edition of RAD Studio comes hot on the heels of the feature-rich RAD Studio 12 Athens release. It will include the new C++Builder Win64 compiler and toolchain, along with significant enhancements to the IDE, an improved Delphi Android toolchain, and extensive quality improvements. 
-
-Join Product Managers Marco Cantu, David Millington, and Nuno Castro, General Manager Kyle Wheeler, Developer Advocate Ian Barker, and Pre-Sales Manager Stephen Ball to see what’s coming in the RAD Studio 12.1 Athens release for Delphi and C++Builder developers. 
-
 ---
 
 Notes from Delphi 12 webinar from November 2023
