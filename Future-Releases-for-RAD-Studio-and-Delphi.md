@@ -5,7 +5,7 @@ Related: [[Delphi Master Release List]]
 
 > “It is time for you lot to get out your comfort zones“ we do it, don’t worry. We are in touch with many customers, have been getting code for specific examples (including large customers projects) and have been spending significant resources addressing specific use cases scenarios at the DelphiLSP engine level and at the compiler level. We were able to fix specific cases, but their impact on the customers at large has been minimal. We are now back to the drawing board and making design changes to the architecture, because handling specific scenarios is not working. We are aware of the situation and prioritizing work in this direction. We are having numerous direct calls with customers, but open to more conversations. Drop us an email and we can arrange an online meeting.
 
-- `2025.03.13` **Public Statement** made during the 12v3 launch webinar by *Nuno Castro* (a Product Manager at Embarcadero) 
+- `2025.03.13` **Public Statement** made during the [12v3 launch webinar](https://youtu.be/77bQ6Xs0kBE?t=2541) by *Nuno Castro* (a Product Manager at Embarcadero) 
 > To finish with I would like to say that Delphi LSP quality is not yet where we wanted it to be especially for customers with large code bases but on the next release we will tackle this problem from a different angle and we will try a new architecture to solve some of the issues that our customers with large code bases are facing and we hope that it will bring better stability and quality overall
 ---
 
