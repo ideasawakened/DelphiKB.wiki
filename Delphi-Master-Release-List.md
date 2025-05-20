@@ -6,7 +6,8 @@ Related: [[Home]]
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[D30.FLORENCE.13.0.0.0]] | *RAD Studio 13 Florence* | *Not Yet Announced* |  |  |
-| [[D29.ATHENS.12.3.0.1]] |*12.3 Patch 1*| *2025.04.28* | - Compiler speed fix<br>- Record constraint regression (partial) fix|  |
+| [[D29.ATHENS.12.3.0.2]] |*12.3 Patch 2*| *2025.05.15* | - May Patch<br>- Cumulative patch completes Patch 1 plus Win64 fixes |  |
+| [[D29.ATHENS.12.3.0.1]] |*12.3 Patch 1*| *2025.04.28* | - April Patch<br>- Compiler speed fix<br>- Record constraint regression (partial) fix|  |
 | [[D29.ATHENS.12.3.0.0]] |**RAD Studio 12 Athens Release 3**| *2025.03.13* | - Third major update to 12.2 Athens<br>- Maintains binary compatibility with 12.2<br>- Includes long-anticipated 64-bit preview version |  |
 | [[D29.ATHENS.12.2.0.2]] |*12.2 Patch 2*| *2024.11.11* | - Adds missing MacOS RTL Source|  |
 | [[D29.ATHENS.12.2.0.1]] |*12.2 Patch 1*| *2024.10.17* | - Inline installer to fix binary compatibility issues of 12.2|  |
