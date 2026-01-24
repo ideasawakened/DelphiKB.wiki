@@ -5,8 +5,8 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[D29.ATHENS.13.0.0.1A]] |*13.0 Patch 1 - Indy*| *2025.09.28* | - dclIndyProtocols370.bpl missing<br>- Unofficial patch|  |
-| [[D29.ATHENS.13.0.0.1]] |*13.0 Patch 1*| *2025.09.26* | - September Patch<br>- PAServer on Mac version number<br>- Headers missing for Win64|  |
+| [[D30.FLORENCE.13.0.0.1A]] |*13.0 Patch 1 - Indy*| *2025.09.28* | - dclIndyProtocols370.bpl missing<br>- Unofficial patch|  |
+| [[D30.FLORENCE.13.0.0.1]] |*13.0 Patch 1*| *2025.09.26* | - September Patch<br>- PAServer on Mac version number<br>- Headers missing for Win64|  |
 | [[D30.FLORENCE.13.0.0.0]] | **RAD Studio 13 Florence** | *2025.09.10* |  |  |
 | [[D29.ATHENS.12.3.0.2]] |*12.3 Patch 2*| *2025.05.15* | - May Patch<br>- Cumulative patch completes Patch 1 plus Win64 fixes |  |
 | [[D29.ATHENS.12.3.0.1]] |*12.3 Patch 1*| *2025.04.28* | - April Patch<br>- Compiler speed fix<br>- Record constraint regression (partial) fix|  |
