@@ -7,7 +7,7 @@ Related: [[Home]]
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[D30.FLORENCE.13.0.0.1A]] |*13.0 Patch 1 Indy*| *2025.09.28* | - Unofficial patch<br>- dclIndyProtocols370.bpl missing|  |
 | [[D30.FLORENCE.13.0.0.1]] |*13.0 Patch 1*| *2025.09.26* | - September Patch<br>- PAServer on Mac version number<br>- Headers missing for Win64|  |
-| [[D30.FLORENCE.13.0.0.0]] | **RAD Studio 13 Florence** | *2025.09.10* | - 64-bit IDE<br>- Language extended: `ternary` operator, `NameOf` intrinsic, `{$PUSHOPT}`, `is not`, `not in`, `noreturn`, managed records implicit `Self`<br>- SmartCore AI Component Pack |  |
+| [[D30.FLORENCE.13.0.0.0]] | **RAD Studio 13 Florence** | *2025.09.10* | - 64-bit IDE<br>- Language extended: `ternary` operator, `NameOf` intrinsic, `{$PUSHOPT}`, `is not`, `not in`, `noreturn`, managed records implicit `Self`<br>- SmartCore AI Component Pack | CompilerVersion: `37.0`<br>RTLVersion = `37.00`<br>IFDEF: `VER370`<br>Package Version: `370`<br>Registry Key: `\Software\Embarcadero`<br>Reg Subkey: `BDS`<br>Reg Version: `37.0`<br>Build Number: `37.0.57242.3601`<br>.dproj ProjectVersion: `20.3`<br>.dproj ProjectFileVersion: `12` |
 | [[D29.ATHENS.12.3.0.2]] |*12.3 Patch 2*| *2025.05.15* | - May Patch<br>- Cumulative patch completes Patch 1 plus Win64 fixes |  |
 | [[D29.ATHENS.12.3.0.1]] |*12.3 Patch 1*| *2025.04.28* | - April Patch<br>- Compiler speed fix<br>- Record constraint regression (partial) fix|  |
 | [[D29.ATHENS.12.3.0.0]] |**RAD Studio 12 Athens Release 3**| *2025.03.13* | - Third major update to 12.2 Athens<br>- Maintains binary compatibility with 12.2<br>- Includes long-anticipated 64-bit preview version |  |
