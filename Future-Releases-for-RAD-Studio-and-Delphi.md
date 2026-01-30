@@ -1,4 +1,27 @@
 Related: [[Delphi Master Release List]]
+### IT Dev Con 2025 interview with Marco Cantu
+Some discussion on future plans:
+See [wiki page for full transcript](https://github.com/ideasawakened/DelphiKB/wiki/IT-DevCon-2025-Interview-with-Marco-Cantu-and-Daniele-Teti)
+- 64-bit IDE transition will be gradual
+  - 3GB memory limit removed
+  - 64-bit database drivers needed
+    - MySQLno longer releases a 32-bit driver (can use MariaDBs for a workaround)
+  - Will eventually retire 32-bit IDE
+  - Will eventually lose support for older 32-bit platforms (except 32-bit Windows which will probably stay forever)
+  - Customers should move to 64-bit (example 64-bit runs better on Windows ARM devices)
+- Smart Code and AI components in RAD Studio 13 as part of long term strategy
+  - "The idea is to have a small engine that isn’t complete and isn’t "done," but above all it's an engine designed to be extended - by us and also by developers."  An architecture you can build upon...like FireDAC is used for various databases.
+- Language enhancements
+  - Part of their target of younger developers and developers coming from other languages
+  - Goal to evolve a language but maintain high level of backward compatiblity
+  - A "breaking" version is likely far off, but preparation in place 
+- Target modernizing of ancient codebases
+  - Example to convert MDI into modern application with tabs to make it look more like it was meant for Windows 11
+  - Renewed push for Linux Desktop (FMXLinux) for kiosk/dedicated task type applications to prevent typical Windows related headaches
+- Secure development practices key for future
+  - Currently in favorable position (compiled code, fewer dependencies..)
+  - Will exploit this further in the future
+
 
 ### LSP Architecture Changes In The Works 
 - `2025.03.20` **Public Statement** Ticket Comment from Marco Cantu [RSS-1887 Codeinsight and CodeCompletion still useless in 12.2](https://embt.atlassian.net/servicedesk/customer/portal/1/RSS-1887)
