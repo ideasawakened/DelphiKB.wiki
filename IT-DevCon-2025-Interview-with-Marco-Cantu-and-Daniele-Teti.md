@@ -1,6 +1,6 @@
-[See Also - Future Release Page](https://github.com/ideasawakened/DelphiKB/wiki/Future-Releases-for-RAD-Studio-and-Delphi)
-
-[YouTube Video](https://youtu.be/QwH5VE-5eIA)
+- [See Also - Future Release Page](https://github.com/ideasawakened/DelphiKB/wiki/Future-Releases-for-RAD-Studio-and-Delphi)
+- [Marco Cantu's Blog Post](https://blog.marcocantu.com/blog/2026-january-interview-itdevcon.html)
+- [YouTube Video](https://youtu.be/QwH5VE-5eIA)
 
 ## English transcript
 00:10 Hi everyone, we’re at TDFC 2025, here.
