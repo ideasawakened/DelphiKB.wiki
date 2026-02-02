@@ -1,3 +1,5 @@
+[See Also - Future Release Page](https://github.com/ideasawakened/DelphiKB/wiki/Future-Releases-for-RAD-Studio-and-Delphi)
+
 [YouTube Video](https://youtu.be/QwH5VE-5eIA)
 
 ## English transcript
