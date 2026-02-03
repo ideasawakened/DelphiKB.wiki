@@ -1,4 +1,9 @@
 Related: [[Delphi Master Release List]]
+
+### Code Formatter removed in v13... will be replaced (no timetable given)
+Ian Barker comment on this [blog post](https://corneliusconcepts.tech/code-formatting-delphi-13) from David Cornelius.
+  `There are, as the article and various comments point out, a lot of other options for having code formatting (some better than others) - Jedi, cnWizards, GExperts, MMX, and PasFmt (which is the one I prefer and use myself and I think does an excellent job). Most of the 3rd party options do a far better job than the outdated formatter that was removed.  We do intend to bring back formatting, of course, but, for now, the best option is one of the several third-party options.`
+
 ### IT Dev Con 2025 interview with Marco Cantu
 Some discussion on future plans:
 See [wiki page for full transcript](https://github.com/ideasawakened/DelphiKB/wiki/IT-DevCon-2025-Interview-with-Marco-Cantu-and-Daniele-Teti)
