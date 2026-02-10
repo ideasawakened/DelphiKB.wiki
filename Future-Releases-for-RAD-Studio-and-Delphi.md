@@ -1,5 +1,10 @@
 Related: [[Delphi Master Release List]]
 
+`2026.02.10` **YouTube Video** `ARM64EC` platform support in the 64-bit IDE revealed in preview mode [Celebrating Delphi’s 31st: Join The Special Anniversary event!](https://youtu.be/MAemnBbn-MQ)
+Possibly ARM64EC support in the 13.1 release.  _(No guarantee)_
+
+<img width="840" height="400" alt="image" src="https://github.com/user-attachments/assets/bd7621c7-29a7-4948-ab3d-59c4d4240799" />
+
 ### Code Formatter removed in v13... will be replaced (no timetable given)
 Ian Barker comment on this [blog post](https://corneliusconcepts.tech/code-formatting-delphi-13) from David Cornelius.
   `There are, as the article and various comments point out, a lot of other options for having code formatting (some better than others) - Jedi, cnWizards, GExperts, MMX, and PasFmt (which is the one I prefer and use myself and I think does an excellent job). Most of the 3rd party options do a far better job than the outdated formatter that was removed.  We do intend to bring back formatting, of course, but, for now, the best option is one of the several third-party options.`
