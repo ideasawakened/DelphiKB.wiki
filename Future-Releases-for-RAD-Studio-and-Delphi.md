@@ -142,3 +142,7 @@ _As presented at DelphiCon 2021_
 ### 2019
 ![10.4 Roadmap](https://github.com/ideasawakened/DelphiKB/blob/master/library/D27.10.4/0675.August2019roadmap.png "August 2019 Roadmap")
 
+
+### 2017
+- [May 2017 Roadmap Commentary from Product Management](https://blogs.embarcadero.com/may-2017-roadmap-commentary-from-product-management/)
+  `Over the next 12 months we are planning to release a new round of features for the Delphi language, particularly focused around the addition of nullable types to the type system, but also improvements on records initialization and finalization`
