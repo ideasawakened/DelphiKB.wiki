@@ -146,3 +146,7 @@ _As presented at DelphiCon 2021_
 ### 2017
 - [May 2017 Roadmap Commentary from Product Management](https://blogs.embarcadero.com/may-2017-roadmap-commentary-from-product-management/)
   `Over the next 12 months we are planning to release a new round of features for the Delphi language, particularly focused around the addition of nullable types to the type system, but also improvements on records initialization and finalization`
+
+2017 Research Areas
+
+<img width="809" height="498" alt="image" src="https://github.com/user-attachments/assets/6773b021-7b27-4f01-837a-1fea3a457949" />
