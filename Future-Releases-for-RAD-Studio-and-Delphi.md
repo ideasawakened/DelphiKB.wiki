@@ -1,5 +1,7 @@
 Related: [[Delphi Master Release List]]
 
+`2026.02.13` **Blog Post** Marco Cantu, Embarcadero [Update Subscription Customers Invited to Join RAD Studio “Amalthea” Beta](https://blogs.embarcadero.com/update-subscription-customers-invited-to-join-rad-studio-amalthea-beta/)
+
 `2026.02.10` **YouTube Video** `ARM64EC` platform support in the 64-bit IDE revealed in preview mode [Celebrating Delphi’s 31st: Join The Special Anniversary event!](https://youtu.be/MAemnBbn-MQ)
 Possibly ARM64EC support in the 13.1 release.  _(No guarantee on release date)_
 One reason for Windows ARM Support is that Microsoft approached Embarcadero asking why a piece of software written with Delphi is very popular on macOS and is not available on Microsoft Windows ARM.
