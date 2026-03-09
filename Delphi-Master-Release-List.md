@@ -5,7 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[D30.FLORENCE.13.1.0.0]] | **RAD Studio 13 Florence Release 1** | *tbd* | - RAD Studio "Amalthea" Beta started  | |
+| [[D30.FLORENCE.13.1.0.0]] | **RAD Studio 13 Florence Release 1** | *Est 2026.03.19* | - RAD Studio "Amalthea" Beta started  | |
 | [[D30.FLORENCE.13.0.0.Claude]] |*13.0 Smart CodeInsight AI Update*| *2025.12.17* | - Claude Support updated<br>- New models supported<br>- Patch available in GetIt|  |
 | [[D30.FLORENCE.13.0.0.2]] |*13.0 Patch 2*| *2025.10.29* | - "October Patch"<br>- reFind fixes<br>- iPadOS 26 compile issue<br>- Beyond Compare open issue|  |
 | [[D30.FLORENCE.13.0.0.1A]] |*13.0 Patch 1 Indy*| *2025.09.28* | - Unofficial patch<br>- dclIndyProtocols370.bpl missing|  |
