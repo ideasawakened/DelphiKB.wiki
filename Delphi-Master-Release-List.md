@@ -5,7 +5,7 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[D30.FLORENCE.13.1.0.1]] |*13.1 Patch 1*| *2026.05.04* | - "May Patch"<br>- Addresses `Assert` behavior change in 13.0<br>- Arm64EC fixes|  |
+| [[D30.FLORENCE.13.1.0.1]] |*13.1 Patch 1*| *2026.05.04* | - "May Patch"<br>- Addresses `Assert` behavior change in 13.0<br>- Fixes FMX using XCode 26.4 and 26.4 SDK<br>- Arm64EC fixes|  |
 | [[D30.FLORENCE.13.1.0.0]] | **RAD Studio 13 Florence Release 1** | *2026.03.19* | - ARM64EC Introduced<br/>- Android API Level 36<br/>- iOS 26 support<br/>- FireMonkey Style Designer<br/>- DelphiLSP LSIF<br/>- Bookmarks Addon integrated | |
 | [[D30.FLORENCE.13.0.0.Claude]] |*13.0 Smart CodeInsight AI Update*| *2025.12.17* | - Claude Support updated<br>- New models supported<br>- Patch available in GetIt|  |
 | [[D30.FLORENCE.13.0.0.2]] |*13.0 Patch 2*| *2025.10.29* | - "October Patch"<br>- reFind fixes<br>- iPadOS 26 compile issue<br>- Beyond Compare open issue|  |
