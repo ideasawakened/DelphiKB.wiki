@@ -112,3 +112,6 @@ Related: [[Home]]
 | [[D02.Delphi-2]] | **Delphi 2** | **1996.02.10** | - **Windows '95 32-bit platform support** <db> - Database grid <br> - AnsiString replaces ShortString as default _string_ type <br> - Visual form inheritance <br> - OLE Automation| CompilerVersion: 9.0 (not defined)<br>IFDEF: VER90<br>Package: n/a<br>.dproj: n/a<br>Registry: \Software\Borland<br>Reg Subkey: Delphi<br>Reg Version: 2.0 <br>Build Number: 1.0.0.0 (Delphi32.exe)|
 | [[D01.Delphi-1.1]] | *Delphi 1 Update* | *1995.08.24* | - Mainly a bug fix release | |
 | [[D01.Delphi-1]] | **Delphi 1** | 1995.02.14 | - **Windows 3.1 1-bit platform support** <br> - Visual 2-way tools <br> - Client/Server package | |
+
+
+See [Stack Overflow question](https://stackoverflow.com/questions/8460037/list-of-delphi-language-features-and-version-in-which-they-were-introduced-depre) for another list of versions and features in each.
