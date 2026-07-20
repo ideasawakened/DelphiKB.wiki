@@ -1,6 +1,6 @@
 Related: [[Delphi Master Release List]]
 
-- `2026.07.20` **Blog Post** Marco Cantu, Embarcadero [Update Subscription Customers Invited to Join RAD Studio “Pasiphae” Beta](https://blogs.embarcadero.com/update-subscription-customers-invited-to-join-rad-studio-pasiphae-beta/)
+`2026.07.20` **Blog Post** Marco Cantu, Embarcadero [Update Subscription Customers Invited to Join RAD Studio “Pasiphae” Beta](https://blogs.embarcadero.com/update-subscription-customers-invited-to-join-rad-studio-pasiphae-beta/)
 
 `2026.02.13` **Blog Post** Marco Cantu, Embarcadero [Update Subscription Customers Invited to Join RAD Studio “Amalthea” Beta](https://blogs.embarcadero.com/update-subscription-customers-invited-to-join-rad-studio-amalthea-beta/)
 
