@@ -106,7 +106,7 @@ Related: [[Home]]
 | D09.Delphi-2005 | **Delphi 2005** | **2004.08.23** | <br> - Multi-unit namespaces <br> - Error Insight<br> - History Tab<br> -  for..in<br> -  Function inlining<br> - Theme-enabled IDE<br> - Refactorings<br> - Wild-card in uses statement<br> - Data Explorer<br> - Integrated DUnit Testing| |
 | D08.Delphi-8 | **Delphi 8 for Net** | **2003.02.18** | <br> - .NET support | |
 | D07.Delphi-7 | **Delphi 7** | **2002.08.28** |  <br> -Web application development  <br> - Windows XP themes| |
-| D06.Delphi-6 | **Delphi 6** | **2001.08.22** |  <br> -Structure Window  <br> - SOAP Web Services  <br> - dbExpress  <br> -BizSnap  <br> -WebSnap  <br> -DataSnap| |
+| [[D06.Delphi-6]] | **Delphi 6** | **2001.08.22** |  <br> -Structure Window  <br> - SOAP Web Services  <br> - dbExpress  <br> -BizSnap  <br> -WebSnap  <br> -DataSnap| |
 | D05.Delphi-5 | **Delphi 5** | **1999.08.04** | <br> - Desktop layouts <br> - Frames <br> - XML support <br> - DBGo for ADO <br> - Language Translations | |
 | D04.Delphi-4 | **Delphi 4** | **1998.05.01** | <br> - Docking, Anchors and Constraints <br> - Method Overloading <br> - Dynamic arrays <br> - **Windows 98 support** | |
 | [[D03.Delphi-3]] | **Delphi 3** | **1997.08.05** | - COM based Interfaces <br> - DLL Debugging <br> - ActiveForms <br> - Code Insight <br> - WebBroker <br> - Component Packages <br> - MIDAS Multi-tier architecture | CompilerVersion: 10.0 (not defined)<br>IFDEF: VER100<br>Package: 30<br>.dproj: n/a<br>Registry: \Software\Borland<br>Reg Subkey: Delphi<br>Reg Version: 3.0<br>Build Number: 3.0.5.53 (Delphi32.exe)|
