@@ -5,6 +5,8 @@ Related: [[Home]]
 
 | fqrn | Release| Date Released | Highlights | Version Detail|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [[D30.FLORENCE.13.2.0.2]] |*13.2 Patch 2*| *2026.12.01* | - "November Linux Patch"<br>- Compiler performance for Linux<br>-  patch resolves compatibility issues caused by unintended AVX instruction requirements in some Linux binaries |  |
+| [[D30.FLORENCE.13.2.0.1]] |*13.2 Patch 1*| *2026.12.01* | - "November General Patch"<br>- Addresses VCL Form Designer issues<br>- Security update for the Delphi RTL TZipFile implementation|  |
 | [[D30.FLORENCE.13.2.0.0]] | **RAD Studio 13 Florence Release 2** | *2026.09.17* | - LLVM 20 based Delphi compilers for Windows Arm64EC and Linux 64-bit <br/>- New Integrated Navigator and Minimap for faster code navigation in large projects<br/>- Two new VCL controls for building modern Windows user  interfaces<br/>- Parallel code generation for significantly faster builds | |
 | [[D30.FLORENCE.13.1.0.1]] |*13.1 Patch 1*| *2026.05.04* | - "May Patch"<br>- Addresses `Assert` behavior change in 13.0<br>- Fixes FMX using XCode 26.4 and 26.4 SDK<br>- Arm64EC fixes|  |
 | [[D30.FLORENCE.13.1.0.0]] | **RAD Studio 13 Florence Release 1** | *2026.03.19* | - ARM64EC Introduced<br/>- Android API Level 36<br/>- iOS 26 support<br/>- FireMonkey Style Designer<br/>- DelphiLSP LSIF<br/>- Bookmarks Addon integrated | |
